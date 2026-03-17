@@ -1,0 +1,440 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\griznu1\Nextcloud\ERR\UNI\5semestre\digitales\1proyecto\CYCLONEIII
+Eadd_sub
+Z1 w1773460112
+Z2 DPx3 std 6 textio 0 22 5>J:;AW>W0[[dW0I6EN1Q0
+Z3 DPx4 ieee 14 std_logic_1164 0 22 5=aWaoGZSMWIcH0i^f`XF1
+Z4 dC:\Users\griznu1\Nextcloud\ERR\UNI\5semestre\digitales\1proyecto\CYCLONEIII
+Z5 8C:/Users/griznu1/Nextcloud/ERR/UNI/5semestre/digitales/1proyecto/CYCLONEIII/add_sub.vhd
+Z6 FC:/Users/griznu1/Nextcloud/ERR/UNI/5semestre/digitales/1proyecto/CYCLONEIII/add_sub.vhd
+l0
+L4
+VXP;5IW?0L^]j65ILQFX=U3
+Z7 OV;C;10.1d;51
+32
+Z8 !s108 1773551113.642000
+Z9 !s90 -reportprogress|300|-work|work|C:/Users/griznu1/Nextcloud/ERR/UNI/5semestre/digitales/1proyecto/CYCLONEIII/add_sub.vhd|
+Z10 !s107 C:/Users/griznu1/Nextcloud/ERR/UNI/5semestre/digitales/1proyecto/CYCLONEIII/add_sub.vhd|
+Z11 o-work work -O0
+Z12 tExplicit 1
+!s100 lXWZzO^CogDjUF@TM4Y021
+!i10b 1
+Afunctional
+Z13 DEx4 work 14 bitn_fulladder 0 22 2:QnWkJ;Uo;;F:EY6=cB=3
+R2
+R3
+Z14 DEx4 work 7 add_sub 0 22 XP;5IW?0L^]j65ILQFX=U3
+l19
+L15
+VkH;CEa;A8L_LI6IWOiIgC1
+R7
+32
+R8
+R9
+R10
+R11
+R12
+!s100 jCgF1mOUQWhN^kWk?d1Gl1
+!i10b 1
+Ebin_to_dec
+Z15 w1773356306
+R2
+R3
+R4
+Z16 8C:/Users/griznu1/Nextcloud/ERR/UNI/5semestre/digitales/1proyecto/CYCLONEIII/bin_to_dec.vhd
+Z17 FC:/Users/griznu1/Nextcloud/ERR/UNI/5semestre/digitales/1proyecto/CYCLONEIII/bin_to_dec.vhd
+l0
+L4
+V?b?W0g7>jOMWT`j7O;oUW3
+R7
+32
+Z18 !s108 1773551113.772000
+Z19 !s90 -reportprogress|300|-work|work|C:/Users/griznu1/Nextcloud/ERR/UNI/5semestre/digitales/1proyecto/CYCLONEIII/bin_to_dec.vhd|
+Z20 !s107 C:/Users/griznu1/Nextcloud/ERR/UNI/5semestre/digitales/1proyecto/CYCLONEIII/bin_to_dec.vhd|
+R11
+R12
+!s100 eoPD11_HL_BI2AfhX3<=b0
+!i10b 1
+Afunctional
+R13
+R2
+R3
+Z21 DEx4 work 10 bin_to_dec 0 22 ?b?W0g7>jOMWT`j7O;oUW3
+l46
+L13
+VOKU_84mU;W5a6jllTU]a=3
+R7
+32
+R18
+R19
+R20
+R11
+R12
+!s100 dZk8n0;T85<jXhE3FJTo22
+!i10b 1
+Ebin_to_sseg
+Z22 w1773406526
+R2
+R3
+R4
+Z23 8C:/Users/griznu1/Nextcloud/ERR/UNI/5semestre/digitales/1proyecto/CYCLONEIII/bin_to_sseg.vhd
+Z24 FC:/Users/griznu1/Nextcloud/ERR/UNI/5semestre/digitales/1proyecto/CYCLONEIII/bin_to_sseg.vhd
+l0
+L4
+VSihdJWeLTlcMkmaj9IcmY3
+R7
+32
+Z25 !s108 1773551113.935000
+Z26 !s90 -reportprogress|30|-work|work|C:/Users/griznu1/Nextcloud/ERR/UNI/5semestre/digitales/1proyecto/CYCLONEIII/bin_to_sseg.vhd|
+Z27 !s107 C:/Users/griznu1/Nextcloud/ERR/UNI/5semestre/digitales/1proyecto/CYCLONEIII/bin_to_sseg.vhd|
+R11
+R12
+!s100 jo]N3L>P1NR@L;LBl0G?f0
+!i10b 1
+Afunctional
+R2
+R3
+Z28 DEx4 work 11 bin_to_sseg 0 22 SihdJWeLTlcMkmaj9IcmY3
+l13
+L12
+VM6>0oH4`g3MZHO4bTaGD_3
+R7
+32
+R25
+R26
+R27
+R11
+R12
+!s100 1B5S1AXIMIj6CnRUlmYB70
+!i10b 1
+Ebit1_fulladder
+Z29 w1772048234
+R2
+R3
+R4
+Z30 8C:/Users/griznu1/Nextcloud/ERR/UNI/5semestre/digitales/1proyecto/CYCLONEIII/bit1_fullAdder.vhd
+Z31 FC:/Users/griznu1/Nextcloud/ERR/UNI/5semestre/digitales/1proyecto/CYCLONEIII/bit1_fullAdder.vhd
+l0
+L4
+VnU^ZCH[iRG9TGD4Ich:Xe3
+R7
+32
+Z32 !s108 1773551114.072000
+Z33 !s90 -reportprogress|30|-work|work|C:/Users/griznu1/Nextcloud/ERR/UNI/5semestre/digitales/1proyecto/CYCLONEIII/bit1_fullAdder.vhd|
+Z34 !s107 C:/Users/griznu1/Nextcloud/ERR/UNI/5semestre/digitales/1proyecto/CYCLONEIII/bit1_fullAdder.vhd|
+R11
+R12
+!s100 eVE:RbW]7WTDChYg@>X?20
+!i10b 1
+Amux_sumador
+R2
+R3
+Z35 DEx4 work 14 bit1_fulladder 0 22 nU^ZCH[iRG9TGD4Ich:Xe3
+l16
+L14
+Vi0H>7C;kOPOY:4@5WdC`T3
+R7
+32
+R32
+R33
+R34
+R11
+R12
+!s100 Jh]9YIZ]aP6G>Xf]Uhj0m0
+!i10b 1
+Ebitn_fulladder
+Z36 w1773270975
+R2
+R3
+R4
+Z37 8C:/Users/griznu1/Nextcloud/ERR/UNI/5semestre/digitales/1proyecto/CYCLONEIII/bitn_fullAdder.vhd
+Z38 FC:/Users/griznu1/Nextcloud/ERR/UNI/5semestre/digitales/1proyecto/CYCLONEIII/bitn_fullAdder.vhd
+l0
+L4
+V2:QnWkJ;Uo;;F:EY6=cB=3
+R7
+32
+Z39 !s108 1773551114.216000
+Z40 !s90 -reportprogress|30|-work|work|C:/Users/griznu1/Nextcloud/ERR/UNI/5semestre/digitales/1proyecto/CYCLONEIII/bitn_fullAdder.vhd|
+Z41 !s107 C:/Users/griznu1/Nextcloud/ERR/UNI/5semestre/digitales/1proyecto/CYCLONEIII/bitn_fullAdder.vhd|
+R11
+R12
+!s100 =kYUg<l<]IWIJ6?=m_Wdg3
+!i10b 1
+Acall
+R35
+R2
+R3
+R13
+l18
+L16
+Vcz2f8oX]FR1jTT@PBI;420
+R7
+32
+R39
+R40
+R41
+R11
+R12
+!s100 Wc:9dFECJ;o@ZQYIjhZnF3
+!i10b 1
+Ecalc
+Z42 w1773529112
+R2
+R3
+R4
+Z43 8C:/Users/griznu1/Nextcloud/ERR/UNI/5semestre/digitales/1proyecto/CYCLONEIII/calc.vhd
+Z44 FC:/Users/griznu1/Nextcloud/ERR/UNI/5semestre/digitales/1proyecto/CYCLONEIII/calc.vhd
+l0
+L4
+V7e=1zMVh2b@;Xb8L2LUfR1
+R7
+32
+Z45 !s108 1773551114.373000
+Z46 !s90 -reportprogress|30|-work|work|C:/Users/griznu1/Nextcloud/ERR/UNI/5semestre/digitales/1proyecto/CYCLONEIII/calc.vhd|
+Z47 !s107 C:/Users/griznu1/Nextcloud/ERR/UNI/5semestre/digitales/1proyecto/CYCLONEIII/calc.vhd|
+R11
+R12
+!s100 XQmZiMN4<JZkjekg]zWAe2
+!i10b 1
+Acall
+R28
+R21
+Z48 DEx4 work 6 d1_sel 0 22 5E7ZOBZ=haRJ3b^aC<1CG1
+Z49 DEx4 work 18 signal_restriction 0 22 O2GeYQCm?8SJ3JdkH:1X40
+Z50 DEx4 work 7 mult_v2 0 22 L0O>8VC1MoQbGNW4d@9Vg1
+R14
+Z51 DEx4 work 12 greater_comp 0 22 =PWgfe>@KT7Q@:7620Uge1
+Z52 DEx4 work 10 great_comp 0 22 a9Q^@mAj@JAd[IUTWePR13
+R2
+R3
+Z53 DEx4 work 4 calc 0 22 7e=1zMVh2b@;Xb8L2LUfR1
+l41
+L22
+V@P:g^N=d?lUJ3ejTL?REl0
+R7
+32
+R45
+R46
+R47
+R11
+R12
+!s100 <VGCj[:3HMV6GoY2lidFT0
+!i10b 1
+Ed1_sel
+Z54 w1773410465
+R2
+R3
+R4
+Z55 8C:/Users/griznu1/Nextcloud/ERR/UNI/5semestre/digitales/1proyecto/CYCLONEIII/D1_sel.vhd
+Z56 FC:/Users/griznu1/Nextcloud/ERR/UNI/5semestre/digitales/1proyecto/CYCLONEIII/D1_sel.vhd
+l0
+L4
+V5E7ZOBZ=haRJ3b^aC<1CG1
+R7
+32
+Z57 !s108 1773551114.580000
+Z58 !s90 -reportprogress|30|-work|work|C:/Users/griznu1/Nextcloud/ERR/UNI/5semestre/digitales/1proyecto/CYCLONEIII/D1_sel.vhd|
+Z59 !s107 C:/Users/griznu1/Nextcloud/ERR/UNI/5semestre/digitales/1proyecto/CYCLONEIII/D1_sel.vhd|
+R11
+R12
+!s100 THZ2cLeUXO2VoMm6[2S<O2
+!i10b 1
+Afunctional
+R13
+R2
+R3
+R48
+l16
+L13
+Vz]Q;jH?d[HLB`gM3z>kb^2
+R7
+32
+R57
+R58
+R59
+R11
+R12
+!s100 glfFkCN=C6ajWR8J5R@C40
+!i10b 1
+Egreat_comp
+Z60 w1773378127
+R2
+R3
+R4
+Z61 8C:/Users/griznu1/Nextcloud/ERR/UNI/5semestre/digitales/1proyecto/CYCLONEIII/great_comp.vhd
+Z62 FC:/Users/griznu1/Nextcloud/ERR/UNI/5semestre/digitales/1proyecto/CYCLONEIII/great_comp.vhd
+l0
+L4
+Va9Q^@mAj@JAd[IUTWePR13
+R7
+32
+Z63 !s108 1773551114.763000
+Z64 !s90 -reportprogress|30|-work|work|C:/Users/griznu1/Nextcloud/ERR/UNI/5semestre/digitales/1proyecto/CYCLONEIII/great_comp.vhd|
+Z65 !s107 C:/Users/griznu1/Nextcloud/ERR/UNI/5semestre/digitales/1proyecto/CYCLONEIII/great_comp.vhd|
+R11
+R12
+!s100 n5;l7d1B2[AEZa:e6fSTL0
+!i10b 1
+Afunctional
+R2
+R3
+R52
+l13
+L12
+V5F=K3m52>?Qdin1]faQ0W0
+R7
+32
+R63
+R64
+R65
+R11
+R12
+!s100 Z=Lj3o3dGCG1H4<6C50U[1
+!i10b 1
+Egreater_comp
+Z66 w1773511863
+R2
+R3
+R4
+Z67 8C:/Users/griznu1/Nextcloud/ERR/UNI/5semestre/digitales/1proyecto/CYCLONEIII/greater_comp.vhd
+Z68 FC:/Users/griznu1/Nextcloud/ERR/UNI/5semestre/digitales/1proyecto/CYCLONEIII/greater_comp.vhd
+l0
+L4
+V=PWgfe>@KT7Q@:7620Uge1
+R7
+32
+Z69 !s108 1773551114.953000
+Z70 !s90 -reportprogress|30|-work|work|C:/Users/griznu1/Nextcloud/ERR/UNI/5semestre/digitales/1proyecto/CYCLONEIII/greater_comp.vhd|
+Z71 !s107 C:/Users/griznu1/Nextcloud/ERR/UNI/5semestre/digitales/1proyecto/CYCLONEIII/greater_comp.vhd|
+R11
+R12
+!s100 d[=Z>0e5dYS2;9LN2?C@?3
+!i10b 1
+Afunctional
+R2
+R3
+R51
+l13
+L12
+VGQ:aSDjAk_VJ]@mFdCOnz1
+R7
+32
+R69
+R70
+R71
+R11
+R12
+!s100 i_FD>ZRUNfYgl>JI6VHD31
+!i10b 1
+Emult_v2
+Z72 w1773332410
+R2
+R3
+R4
+Z73 8C:/Users/griznu1/Nextcloud/ERR/UNI/5semestre/digitales/1proyecto/CYCLONEIII/mult_v2.vhd
+Z74 FC:/Users/griznu1/Nextcloud/ERR/UNI/5semestre/digitales/1proyecto/CYCLONEIII/mult_v2.vhd
+l0
+L4
+VL0O>8VC1MoQbGNW4d@9Vg1
+R7
+32
+Z75 !s108 1773551115.128000
+Z76 !s90 -reportprogress|30|-work|work|C:/Users/griznu1/Nextcloud/ERR/UNI/5semestre/digitales/1proyecto/CYCLONEIII/mult_v2.vhd|
+Z77 !s107 C:/Users/griznu1/Nextcloud/ERR/UNI/5semestre/digitales/1proyecto/CYCLONEIII/mult_v2.vhd|
+R11
+R12
+!s100 >`ZacNSJKcLoTI<D;`AoT1
+!i10b 1
+Afunctional
+R13
+R2
+R3
+R50
+l26
+L13
+ViZP=11O0iEO[;E>7zWPmL1
+R7
+32
+R75
+R76
+R77
+R11
+R12
+!s100 a60i9gZfCL]F8JYS3cR_`0
+!i10b 1
+Esignal_restriction
+Z78 w1773376507
+R2
+R3
+R4
+Z79 8C:/Users/griznu1/Nextcloud/ERR/UNI/5semestre/digitales/1proyecto/CYCLONEIII/signal_restriction.vhd
+Z80 FC:/Users/griznu1/Nextcloud/ERR/UNI/5semestre/digitales/1proyecto/CYCLONEIII/signal_restriction.vhd
+l0
+L4
+VO2GeYQCm?8SJ3JdkH:1X40
+R7
+32
+Z81 !s108 1773551115.267000
+Z82 !s90 -reportprogress|30|-work|work|C:/Users/griznu1/Nextcloud/ERR/UNI/5semestre/digitales/1proyecto/CYCLONEIII/signal_restriction.vhd|
+Z83 !s107 C:/Users/griznu1/Nextcloud/ERR/UNI/5semestre/digitales/1proyecto/CYCLONEIII/signal_restriction.vhd|
+R11
+R12
+!s100 X`aNEA`m;JLZjbbd@>5Dd0
+!i10b 1
+Afunctional
+R52
+R2
+R3
+R49
+l15
+L12
+VEOe>TXDL`HA]=?T7MYPH11
+!s100 G_N;P7ScQ9RX5NjHgi[380
+R7
+32
+R81
+R82
+R83
+R11
+R12
+!i10b 1
+Etb_calc
+Z84 w1773507784
+R2
+R3
+R4
+Z85 8C:/Users/griznu1/Nextcloud/ERR/UNI/5semestre/digitales/1proyecto/CYCLONEIII/TB_calc.vhd
+Z86 FC:/Users/griznu1/Nextcloud/ERR/UNI/5semestre/digitales/1proyecto/CYCLONEIII/TB_calc.vhd
+l0
+L4
+VU=UnmBC`IVNjgU`CU8T3O1
+!s100 =0_gTefT?:b9_79Ybh;7g2
+R7
+32
+!i10b 1
+Z87 !s108 1773551115.409000
+Z88 !s90 -reportprogress|30|-work|work|C:/Users/griznu1/Nextcloud/ERR/UNI/5semestre/digitales/1proyecto/CYCLONEIII/TB_calc.vhd|
+Z89 !s107 C:/Users/griznu1/Nextcloud/ERR/UNI/5semestre/digitales/1proyecto/CYCLONEIII/TB_calc.vhd|
+R11
+R12
+Atestbench
+R53
+R2
+R3
+Z90 DEx4 work 7 tb_calc 0 22 U=UnmBC`IVNjgU`CU8T3O1
+l20
+L7
+Z91 V33cN:69;2JjUW>FWZmN7H0
+Z92 !s100 <iB>nk0j_Sg;;Dh_4bODa2
+R7
+32
+!i10b 1
+R87
+R88
+R89
+R11
+R12

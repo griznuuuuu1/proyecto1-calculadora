@@ -1,0 +1,131 @@
+LIBRARY IEEE;
+USE IEEE.STD_LOGIC_1164.ALL;
+-------------------------------------------------------
+ENTITY TB_calc IS
+END ENTITY TB_calc;
+-------------------------------------------------------
+ARCHITECTURE testbench OF TB_calc IS
+SIGNAL A_TB       : STD_LOGIC_VECTOR(3 DOWNTO 0);
+SIGNAL B_TB       : STD_LOGIC_VECTOR(3 DOWNTO 0);
+SIGNAL SUM_SUB_TB : STD_LOGIC := '1'            ;
+SIGNAL SUM_MUL_TB : STD_LOGIC := '1'            ;
+SIGNAL DIGIT3_TB  : STD_LOGIC_VECTOR(4 DOWNTO 0);
+SIGNAL DIGIT2_TB  : STD_LOGIC_VECTOR(4 DOWNTO 0);
+SIGNAL DIGIT1_TB  : STD_LOGIC_VECTOR(4 DOWNTO 0);
+SIGNAL DIGIT0_TB  : STD_LOGIC_VECTOR(4 DOWNTO 0);
+SIGNAL SSEG0_TB   : STD_LOGIC_VECTOR(6 DOWNTO 0);
+SIGNAL SSEG1_TB   : STD_LOGIC_VECTOR(6 DOWNTO 0);
+SIGNAL SSEG2_TB   : STD_LOGIC_VECTOR(6 DOWNTO 0);
+SIGNAL SSEG3_TB   : STD_LOGIC_VECTOR(6 DOWNTO 0);
+BEGIN
+	
+	DUT : ENTITY WORK.calc
+	PORT MAP
+	(
+		A       => A_TB      ,
+		B       => B_TB      ,
+		SUM_SUB => SUM_SUB_TB,
+		SUM_MUL => SUM_MUL_TB,
+		DIGIT3  => DIGIT3_TB ,
+		DIGIT2  => DIGIT2_TB ,
+		DIGIT1  => DIGIT1_TB ,
+		DIGIT0  => DIGIT0_TB ,
+		SSEG0   => SSEG0_TB  ,
+		SSEG1   => SSEG1_TB  ,
+		SSEG2   => SSEG2_TB  ,
+		SSEG3   => SSEG3_TB
+	);
+	
+	--SUM_SUB_TB <= (NOT SUM_SUB_TB) AFTER 10 ns;
+	--SUM_MUL_TB <= (NOT SUM_MUL_TB) AFTER 20 ns;
+	SUM_SUB_TB <= '0' AFTER 160 ns;
+	SUM_MUL_TB <= '0' AFTER 320 ns;
+	A_TB <= "0000" AFTER   0 ns,
+			"0001" AFTER  10 ns,
+			"0010" AFTER  20 ns,
+			"0011" AFTER  30 ns,
+			"0100" AFTER  40 ns,
+			"0101" AFTER  50 ns,
+			"0110" AFTER  60 ns,
+			"0111" AFTER  70 ns,
+			"1000" AFTER  80 ns,
+			"1001" AFTER  90 ns,
+			"1010" AFTER 100 ns,
+			"1011" AFTER 110 ns,
+			"1100" AFTER 120 ns,
+			"1101" AFTER 130 ns,
+			"1110" AFTER 140 ns,
+			"1111" AFTER 150 ns,
+			"0000" AFTER 160 ns,
+			"0001" AFTER 170 ns,
+			"0010" AFTER 180 ns,
+			"0011" AFTER 190 ns,
+			"0100" AFTER 200 ns,
+			"0101" AFTER 210 ns,
+			"0110" AFTER 220 ns,
+			"0111" AFTER 230 ns,
+			"1000" AFTER 240 ns,
+			"1001" AFTER 250 ns,
+			"1010" AFTER 260 ns,
+			"1011" AFTER 270 ns,
+			"1100" AFTER 280 ns,
+			"1101" AFTER 290 ns,
+			"1110" AFTER 300 ns,
+			"1111" AFTER 310 ns,
+			"1001" AFTER 320 ns;
+	
+	B_TB <= "0000" AFTER   0 ns,
+			"0001" AFTER  10 ns,
+			"0010" AFTER  20 ns,
+			"0011" AFTER  30 ns,
+			"0100" AFTER  40 ns,
+			"0101" AFTER  50 ns,
+			"0110" AFTER  60 ns,
+			"0111" AFTER  70 ns,
+			"1000" AFTER  80 ns,
+			"1001" AFTER  90 ns,
+			"1010" AFTER 100 ns,
+			"1011" AFTER 110 ns,
+			"1100" AFTER 120 ns,
+			"1101" AFTER 130 ns,
+			"1110" AFTER 140 ns,
+			"1111" AFTER 150 ns,
+			"1111" AFTER 160 ns,
+			"1110" AFTER 170 ns,
+			"1101" AFTER 180 ns,
+			"1100" AFTER 190 ns,
+			"1011" AFTER 200 ns,
+			"1010" AFTER 210 ns,
+			"1001" AFTER 220 ns,
+			"1000" AFTER 230 ns,
+			"0111" AFTER 240 ns,
+			"0110" AFTER 250 ns,
+			"0101" AFTER 260 ns,
+			"0100" AFTER 270 ns,
+			"0011" AFTER 280 ns,
+			"0010" AFTER 290 ns,
+			"0001" AFTER 300 ns,
+			"0000" AFTER 310 ns,
+			"0000" AFTER 320 ns,
+			"0001" AFTER 330 ns,
+			"0010" AFTER 340 ns,
+			"0011" AFTER 350 ns,
+			"0100" AFTER 360 ns,
+			"0101" AFTER 370 ns,
+			"0110" AFTER 380 ns,
+			"0111" AFTER 390 ns,
+			"1000" AFTER 400 ns,
+			"1001" AFTER 410 ns,
+			"1010" AFTER 420 ns,
+			"1011" AFTER 430 ns,
+			"1100" AFTER 440 ns,
+			"1101" AFTER 450 ns,
+			"1110" AFTER 460 ns,
+			"1111" AFTER 470 ns;
+	
+END ARCHITECTURE testbench;
+
+
+
+
+
