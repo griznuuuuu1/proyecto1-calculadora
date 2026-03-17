@@ -1,0 +1,2831 @@
+|Calculadora_Top
+SW[0] => res_final[8].OUTPUTSELECT
+SW[0] => res_final[7].OUTPUTSELECT
+SW[0] => res_final[6].OUTPUTSELECT
+SW[0] => res_final[5].OUTPUTSELECT
+SW[0] => res_final[4].OUTPUTSELECT
+SW[0] => res_final[3].OUTPUTSELECT
+SW[0] => res_final[2].OUTPUTSELECT
+SW[0] => res_final[1].OUTPUTSELECT
+SW[0] => res_final[0].OUTPUTSELECT
+SW[1] => add_sub:ALU_SR.SUM_SUB
+SW[2] => LessThan1.IN8
+SW[2] => disp_B_val[0].DATAA
+SW[2] => add_sub:ALU_SR.B[0]
+SW[2] => mult_v2:ALU_M.B[0]
+SW[3] => LessThan1.IN7
+SW[3] => disp_B_val[1].DATAA
+SW[3] => add_sub:ALU_SR.B[1]
+SW[3] => mult_v2:ALU_M.B[1]
+SW[4] => LessThan1.IN6
+SW[4] => disp_B_val[2].DATAA
+SW[4] => add_sub:ALU_SR.B[2]
+SW[4] => mult_v2:ALU_M.B[2]
+SW[5] => LessThan1.IN5
+SW[5] => disp_B_val[3].DATAA
+SW[5] => add_sub:ALU_SR.B[3]
+SW[5] => mult_v2:ALU_M.B[3]
+SW[6] => LessThan0.IN8
+SW[6] => disp_A_val[0].DATAA
+SW[6] => add_sub:ALU_SR.A[0]
+SW[6] => mult_v2:ALU_M.A[0]
+SW[7] => LessThan0.IN7
+SW[7] => disp_A_val[1].DATAA
+SW[7] => add_sub:ALU_SR.A[1]
+SW[7] => mult_v2:ALU_M.A[1]
+SW[8] => LessThan0.IN6
+SW[8] => disp_A_val[2].DATAA
+SW[8] => add_sub:ALU_SR.A[2]
+SW[8] => mult_v2:ALU_M.A[2]
+SW[9] => LessThan0.IN5
+SW[9] => disp_A_val[3].DATAA
+SW[9] => add_sub:ALU_SR.A[3]
+SW[9] => mult_v2:ALU_M.A[3]
+HEX0[0] <= bin_to_sseg:Disp_Res_U.SSEG[0]
+HEX0[1] <= bin_to_sseg:Disp_Res_U.SSEG[1]
+HEX0[2] <= bin_to_sseg:Disp_Res_U.SSEG[2]
+HEX0[3] <= bin_to_sseg:Disp_Res_U.SSEG[3]
+HEX0[4] <= bin_to_sseg:Disp_Res_U.SSEG[4]
+HEX0[5] <= bin_to_sseg:Disp_Res_U.SSEG[5]
+HEX0[6] <= bin_to_sseg:Disp_Res_U.SSEG[6]
+HEX1[0] <= bin_to_sseg:Disp_Res_D.SSEG[0]
+HEX1[1] <= bin_to_sseg:Disp_Res_D.SSEG[1]
+HEX1[2] <= bin_to_sseg:Disp_Res_D.SSEG[2]
+HEX1[3] <= bin_to_sseg:Disp_Res_D.SSEG[3]
+HEX1[4] <= bin_to_sseg:Disp_Res_D.SSEG[4]
+HEX1[5] <= bin_to_sseg:Disp_Res_D.SSEG[5]
+HEX1[6] <= bin_to_sseg:Disp_Res_D.SSEG[6]
+HEX2[0] <= bin_to_sseg:Disp_B.SSEG[0]
+HEX2[1] <= bin_to_sseg:Disp_B.SSEG[1]
+HEX2[2] <= bin_to_sseg:Disp_B.SSEG[2]
+HEX2[3] <= bin_to_sseg:Disp_B.SSEG[3]
+HEX2[4] <= bin_to_sseg:Disp_B.SSEG[4]
+HEX2[5] <= bin_to_sseg:Disp_B.SSEG[5]
+HEX2[6] <= bin_to_sseg:Disp_B.SSEG[6]
+HEX3[0] <= bin_to_sseg:Disp_A.SSEG[0]
+HEX3[1] <= bin_to_sseg:Disp_A.SSEG[1]
+HEX3[2] <= bin_to_sseg:Disp_A.SSEG[2]
+HEX3[3] <= bin_to_sseg:Disp_A.SSEG[3]
+HEX3[4] <= bin_to_sseg:Disp_A.SSEG[4]
+HEX3[5] <= bin_to_sseg:Disp_A.SSEG[5]
+HEX3[6] <= bin_to_sseg:Disp_A.SSEG[6]
+
+
+|Calculadora_Top|bin_to_sseg:Disp_A
+A[0] => Mux0.IN36
+A[0] => Mux1.IN36
+A[0] => Mux2.IN36
+A[0] => Mux3.IN36
+A[0] => Mux4.IN36
+A[0] => Mux5.IN36
+A[0] => Mux6.IN36
+A[1] => Mux0.IN35
+A[1] => Mux1.IN35
+A[1] => Mux2.IN35
+A[1] => Mux3.IN35
+A[1] => Mux4.IN35
+A[1] => Mux5.IN35
+A[1] => Mux6.IN35
+A[2] => Mux0.IN34
+A[2] => Mux1.IN34
+A[2] => Mux2.IN34
+A[2] => Mux3.IN34
+A[2] => Mux4.IN34
+A[2] => Mux5.IN34
+A[2] => Mux6.IN34
+A[3] => Mux0.IN33
+A[3] => Mux1.IN33
+A[3] => Mux2.IN33
+A[3] => Mux3.IN33
+A[3] => Mux4.IN33
+A[3] => Mux5.IN33
+A[3] => Mux6.IN33
+A[4] => Mux0.IN32
+A[4] => Mux1.IN32
+A[4] => Mux2.IN32
+A[4] => Mux3.IN32
+A[4] => Mux4.IN32
+A[4] => Mux5.IN32
+A[4] => Mux6.IN32
+SSEG[0] <= Mux6.DB_MAX_OUTPUT_PORT_TYPE
+SSEG[1] <= Mux5.DB_MAX_OUTPUT_PORT_TYPE
+SSEG[2] <= Mux4.DB_MAX_OUTPUT_PORT_TYPE
+SSEG[3] <= Mux3.DB_MAX_OUTPUT_PORT_TYPE
+SSEG[4] <= Mux2.DB_MAX_OUTPUT_PORT_TYPE
+SSEG[5] <= Mux1.DB_MAX_OUTPUT_PORT_TYPE
+SSEG[6] <= Mux0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_sseg:Disp_B
+A[0] => Mux0.IN36
+A[0] => Mux1.IN36
+A[0] => Mux2.IN36
+A[0] => Mux3.IN36
+A[0] => Mux4.IN36
+A[0] => Mux5.IN36
+A[0] => Mux6.IN36
+A[1] => Mux0.IN35
+A[1] => Mux1.IN35
+A[1] => Mux2.IN35
+A[1] => Mux3.IN35
+A[1] => Mux4.IN35
+A[1] => Mux5.IN35
+A[1] => Mux6.IN35
+A[2] => Mux0.IN34
+A[2] => Mux1.IN34
+A[2] => Mux2.IN34
+A[2] => Mux3.IN34
+A[2] => Mux4.IN34
+A[2] => Mux5.IN34
+A[2] => Mux6.IN34
+A[3] => Mux0.IN33
+A[3] => Mux1.IN33
+A[3] => Mux2.IN33
+A[3] => Mux3.IN33
+A[3] => Mux4.IN33
+A[3] => Mux5.IN33
+A[3] => Mux6.IN33
+A[4] => Mux0.IN32
+A[4] => Mux1.IN32
+A[4] => Mux2.IN32
+A[4] => Mux3.IN32
+A[4] => Mux4.IN32
+A[4] => Mux5.IN32
+A[4] => Mux6.IN32
+SSEG[0] <= Mux6.DB_MAX_OUTPUT_PORT_TYPE
+SSEG[1] <= Mux5.DB_MAX_OUTPUT_PORT_TYPE
+SSEG[2] <= Mux4.DB_MAX_OUTPUT_PORT_TYPE
+SSEG[3] <= Mux3.DB_MAX_OUTPUT_PORT_TYPE
+SSEG[4] <= Mux2.DB_MAX_OUTPUT_PORT_TYPE
+SSEG[5] <= Mux1.DB_MAX_OUTPUT_PORT_TYPE
+SSEG[6] <= Mux0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|add_sub:ALU_SR
+A[0] => bitn_fulladder:FULLADD.A[0]
+A[1] => bitn_fulladder:FULLADD.A[1]
+A[2] => bitn_fulladder:FULLADD.A[2]
+A[3] => bitn_fulladder:FULLADD.A[3]
+A[4] => bitn_fulladder:FULLADD.A[4]
+A[5] => bitn_fulladder:FULLADD.A[5]
+A[6] => bitn_fulladder:FULLADD.A[6]
+A[7] => bitn_fulladder:FULLADD.A[7]
+A[8] => bitn_fulladder:FULLADD.A[8]
+B[0] => SEL_B[0].DATAB
+B[0] => bitn_fulladder:COMP2_ADD.A[0]
+B[1] => SEL_B[1].DATAB
+B[1] => bitn_fulladder:COMP2_ADD.A[1]
+B[2] => SEL_B[2].DATAB
+B[2] => bitn_fulladder:COMP2_ADD.A[2]
+B[3] => SEL_B[3].DATAB
+B[3] => bitn_fulladder:COMP2_ADD.A[3]
+B[4] => SEL_B[4].DATAB
+B[4] => bitn_fulladder:COMP2_ADD.A[4]
+B[5] => SEL_B[5].DATAB
+B[5] => bitn_fulladder:COMP2_ADD.A[5]
+B[6] => SEL_B[6].DATAB
+B[6] => bitn_fulladder:COMP2_ADD.A[6]
+B[7] => SEL_B[7].DATAB
+B[7] => bitn_fulladder:COMP2_ADD.A[7]
+B[8] => SEL_B[8].DATAB
+B[8] => bitn_fulladder:COMP2_ADD.A[8]
+SUM_SUB => SEL_B[8].OUTPUTSELECT
+SUM_SUB => SEL_B[7].OUTPUTSELECT
+SUM_SUB => SEL_B[6].OUTPUTSELECT
+SUM_SUB => SEL_B[5].OUTPUTSELECT
+SUM_SUB => SEL_B[4].OUTPUTSELECT
+SUM_SUB => SEL_B[3].OUTPUTSELECT
+SUM_SUB => SEL_B[2].OUTPUTSELECT
+SUM_SUB => SEL_B[1].OUTPUTSELECT
+SUM_SUB => SEL_B[0].OUTPUTSELECT
+S[0] <= bitn_fulladder:FULLADD.S[0]
+S[1] <= bitn_fulladder:FULLADD.S[1]
+S[2] <= bitn_fulladder:FULLADD.S[2]
+S[3] <= bitn_fulladder:FULLADD.S[3]
+S[4] <= bitn_fulladder:FULLADD.S[4]
+S[5] <= bitn_fulladder:FULLADD.S[5]
+S[6] <= bitn_fulladder:FULLADD.S[6]
+S[7] <= bitn_fulladder:FULLADD.S[7]
+S[8] <= bitn_fulladder:FULLADD.S[8]
+
+
+|Calculadora_Top|add_sub:ALU_SR|bitn_fullAdder:COMP2_ADD
+A[0] => bit1_fulladder:fullAdder0.A
+A[1] => bit1_fulladder:fullAdderLoop:1:fullAdder_i.A
+A[2] => bit1_fulladder:fullAdderLoop:2:fullAdder_i.A
+A[3] => bit1_fulladder:fullAdderLoop:3:fullAdder_i.A
+A[4] => bit1_fulladder:fullAdderLoop:4:fullAdder_i.A
+A[5] => bit1_fulladder:fullAdderLoop:5:fullAdder_i.A
+A[6] => bit1_fulladder:fullAdderLoop:6:fullAdder_i.A
+A[7] => bit1_fulladder:fullAdderLoop:7:fullAdder_i.A
+A[8] => bit1_fulladder:fullAdderLoop:8:fullAdder_i.A
+B[0] => bit1_fulladder:fullAdder0.B
+B[1] => bit1_fulladder:fullAdderLoop:1:fullAdder_i.B
+B[2] => bit1_fulladder:fullAdderLoop:2:fullAdder_i.B
+B[3] => bit1_fulladder:fullAdderLoop:3:fullAdder_i.B
+B[4] => bit1_fulladder:fullAdderLoop:4:fullAdder_i.B
+B[5] => bit1_fulladder:fullAdderLoop:5:fullAdder_i.B
+B[6] => bit1_fulladder:fullAdderLoop:6:fullAdder_i.B
+B[7] => bit1_fulladder:fullAdderLoop:7:fullAdder_i.B
+B[8] => bit1_fulladder:fullAdderLoop:8:fullAdder_i.B
+Cin => bit1_fulladder:fullAdder0.Cin
+Cout <= bit1_fulladder:fullAdderLoop:8:fullAdder_i.Cout
+S[0] <= bit1_fulladder:fullAdder0.S
+S[1] <= bit1_fulladder:fullAdderLoop:1:fullAdder_i.S
+S[2] <= bit1_fulladder:fullAdderLoop:2:fullAdder_i.S
+S[3] <= bit1_fulladder:fullAdderLoop:3:fullAdder_i.S
+S[4] <= bit1_fulladder:fullAdderLoop:4:fullAdder_i.S
+S[5] <= bit1_fulladder:fullAdderLoop:5:fullAdder_i.S
+S[6] <= bit1_fulladder:fullAdderLoop:6:fullAdder_i.S
+S[7] <= bit1_fulladder:fullAdderLoop:7:fullAdder_i.S
+S[8] <= bit1_fulladder:fullAdderLoop:8:fullAdder_i.S
+
+
+|Calculadora_Top|add_sub:ALU_SR|bitn_fullAdder:COMP2_ADD|bit1_fullAdder:fullAdder0
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|add_sub:ALU_SR|bitn_fullAdder:COMP2_ADD|bit1_fullAdder:\fullAdderLoop:1:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|add_sub:ALU_SR|bitn_fullAdder:COMP2_ADD|bit1_fullAdder:\fullAdderLoop:2:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|add_sub:ALU_SR|bitn_fullAdder:COMP2_ADD|bit1_fullAdder:\fullAdderLoop:3:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|add_sub:ALU_SR|bitn_fullAdder:COMP2_ADD|bit1_fullAdder:\fullAdderLoop:4:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|add_sub:ALU_SR|bitn_fullAdder:COMP2_ADD|bit1_fullAdder:\fullAdderLoop:5:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|add_sub:ALU_SR|bitn_fullAdder:COMP2_ADD|bit1_fullAdder:\fullAdderLoop:6:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|add_sub:ALU_SR|bitn_fullAdder:COMP2_ADD|bit1_fullAdder:\fullAdderLoop:7:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|add_sub:ALU_SR|bitn_fullAdder:COMP2_ADD|bit1_fullAdder:\fullAdderLoop:8:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|add_sub:ALU_SR|bitn_fullAdder:FULLADD
+A[0] => bit1_fulladder:fullAdder0.A
+A[1] => bit1_fulladder:fullAdderLoop:1:fullAdder_i.A
+A[2] => bit1_fulladder:fullAdderLoop:2:fullAdder_i.A
+A[3] => bit1_fulladder:fullAdderLoop:3:fullAdder_i.A
+A[4] => bit1_fulladder:fullAdderLoop:4:fullAdder_i.A
+A[5] => bit1_fulladder:fullAdderLoop:5:fullAdder_i.A
+A[6] => bit1_fulladder:fullAdderLoop:6:fullAdder_i.A
+A[7] => bit1_fulladder:fullAdderLoop:7:fullAdder_i.A
+A[8] => bit1_fulladder:fullAdderLoop:8:fullAdder_i.A
+B[0] => bit1_fulladder:fullAdder0.B
+B[1] => bit1_fulladder:fullAdderLoop:1:fullAdder_i.B
+B[2] => bit1_fulladder:fullAdderLoop:2:fullAdder_i.B
+B[3] => bit1_fulladder:fullAdderLoop:3:fullAdder_i.B
+B[4] => bit1_fulladder:fullAdderLoop:4:fullAdder_i.B
+B[5] => bit1_fulladder:fullAdderLoop:5:fullAdder_i.B
+B[6] => bit1_fulladder:fullAdderLoop:6:fullAdder_i.B
+B[7] => bit1_fulladder:fullAdderLoop:7:fullAdder_i.B
+B[8] => bit1_fulladder:fullAdderLoop:8:fullAdder_i.B
+Cin => bit1_fulladder:fullAdder0.Cin
+Cout <= bit1_fulladder:fullAdderLoop:8:fullAdder_i.Cout
+S[0] <= bit1_fulladder:fullAdder0.S
+S[1] <= bit1_fulladder:fullAdderLoop:1:fullAdder_i.S
+S[2] <= bit1_fulladder:fullAdderLoop:2:fullAdder_i.S
+S[3] <= bit1_fulladder:fullAdderLoop:3:fullAdder_i.S
+S[4] <= bit1_fulladder:fullAdderLoop:4:fullAdder_i.S
+S[5] <= bit1_fulladder:fullAdderLoop:5:fullAdder_i.S
+S[6] <= bit1_fulladder:fullAdderLoop:6:fullAdder_i.S
+S[7] <= bit1_fulladder:fullAdderLoop:7:fullAdder_i.S
+S[8] <= bit1_fulladder:fullAdderLoop:8:fullAdder_i.S
+
+
+|Calculadora_Top|add_sub:ALU_SR|bitn_fullAdder:FULLADD|bit1_fullAdder:fullAdder0
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|add_sub:ALU_SR|bitn_fullAdder:FULLADD|bit1_fullAdder:\fullAdderLoop:1:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|add_sub:ALU_SR|bitn_fullAdder:FULLADD|bit1_fullAdder:\fullAdderLoop:2:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|add_sub:ALU_SR|bitn_fullAdder:FULLADD|bit1_fullAdder:\fullAdderLoop:3:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|add_sub:ALU_SR|bitn_fullAdder:FULLADD|bit1_fullAdder:\fullAdderLoop:4:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|add_sub:ALU_SR|bitn_fullAdder:FULLADD|bit1_fullAdder:\fullAdderLoop:5:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|add_sub:ALU_SR|bitn_fullAdder:FULLADD|bit1_fullAdder:\fullAdderLoop:6:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|add_sub:ALU_SR|bitn_fullAdder:FULLADD|bit1_fullAdder:\fullAdderLoop:7:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|add_sub:ALU_SR|bitn_fullAdder:FULLADD|bit1_fullAdder:\fullAdderLoop:8:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|mult_v2:ALU_M
+A[0] => PROD0_F[0].IN0
+A[0] => PROD1_F[1].IN0
+A[0] => PROD2_F[2].IN0
+A[0] => PROD3_F[3].IN0
+A[1] => PROD0_F[1].IN0
+A[1] => PROD1_F[2].IN0
+A[1] => PROD2_F[3].IN0
+A[1] => PROD3_F[4].IN0
+A[2] => PROD0_F[2].IN0
+A[2] => PROD1_F[3].IN0
+A[2] => PROD2_F[4].IN0
+A[2] => PROD3_F[5].IN0
+A[3] => PROD0_F[3].IN0
+A[3] => PROD1_F[4].IN0
+A[3] => PROD2_F[5].IN0
+A[3] => PROD3_F[6].IN0
+B[0] => PROD0_F[0].IN1
+B[0] => PROD0_F[1].IN1
+B[0] => PROD0_F[2].IN1
+B[0] => PROD0_F[3].IN1
+B[1] => PROD1_F[1].IN1
+B[1] => PROD1_F[2].IN1
+B[1] => PROD1_F[3].IN1
+B[1] => PROD1_F[4].IN1
+B[2] => PROD2_F[2].IN1
+B[2] => PROD2_F[3].IN1
+B[2] => PROD2_F[4].IN1
+B[2] => PROD2_F[5].IN1
+B[3] => PROD3_F[3].IN1
+B[3] => PROD3_F[4].IN1
+B[3] => PROD3_F[5].IN1
+B[3] => PROD3_F[6].IN1
+S[0] <= bitn_fulladder:SUM2.S[0]
+S[1] <= bitn_fulladder:SUM2.S[1]
+S[2] <= bitn_fulladder:SUM2.S[2]
+S[3] <= bitn_fulladder:SUM2.S[3]
+S[4] <= bitn_fulladder:SUM2.S[4]
+S[5] <= bitn_fulladder:SUM2.S[5]
+S[6] <= bitn_fulladder:SUM2.S[6]
+S[7] <= bitn_fulladder:SUM2.S[7]
+S[8] <= <GND>
+
+
+|Calculadora_Top|mult_v2:ALU_M|bitn_fullAdder:SUM0
+A[0] => bit1_fulladder:fullAdder0.A
+A[1] => bit1_fulladder:fullAdderLoop:1:fullAdder_i.A
+A[2] => bit1_fulladder:fullAdderLoop:2:fullAdder_i.A
+A[3] => bit1_fulladder:fullAdderLoop:3:fullAdder_i.A
+A[4] => bit1_fulladder:fullAdderLoop:4:fullAdder_i.A
+A[5] => bit1_fulladder:fullAdderLoop:5:fullAdder_i.A
+A[6] => bit1_fulladder:fullAdderLoop:6:fullAdder_i.A
+A[7] => bit1_fulladder:fullAdderLoop:7:fullAdder_i.A
+B[0] => bit1_fulladder:fullAdder0.B
+B[1] => bit1_fulladder:fullAdderLoop:1:fullAdder_i.B
+B[2] => bit1_fulladder:fullAdderLoop:2:fullAdder_i.B
+B[3] => bit1_fulladder:fullAdderLoop:3:fullAdder_i.B
+B[4] => bit1_fulladder:fullAdderLoop:4:fullAdder_i.B
+B[5] => bit1_fulladder:fullAdderLoop:5:fullAdder_i.B
+B[6] => bit1_fulladder:fullAdderLoop:6:fullAdder_i.B
+B[7] => bit1_fulladder:fullAdderLoop:7:fullAdder_i.B
+Cin => bit1_fulladder:fullAdder0.Cin
+Cout <= bit1_fulladder:fullAdderLoop:7:fullAdder_i.Cout
+S[0] <= bit1_fulladder:fullAdder0.S
+S[1] <= bit1_fulladder:fullAdderLoop:1:fullAdder_i.S
+S[2] <= bit1_fulladder:fullAdderLoop:2:fullAdder_i.S
+S[3] <= bit1_fulladder:fullAdderLoop:3:fullAdder_i.S
+S[4] <= bit1_fulladder:fullAdderLoop:4:fullAdder_i.S
+S[5] <= bit1_fulladder:fullAdderLoop:5:fullAdder_i.S
+S[6] <= bit1_fulladder:fullAdderLoop:6:fullAdder_i.S
+S[7] <= bit1_fulladder:fullAdderLoop:7:fullAdder_i.S
+
+
+|Calculadora_Top|mult_v2:ALU_M|bitn_fullAdder:SUM0|bit1_fullAdder:fullAdder0
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|mult_v2:ALU_M|bitn_fullAdder:SUM0|bit1_fullAdder:\fullAdderLoop:1:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|mult_v2:ALU_M|bitn_fullAdder:SUM0|bit1_fullAdder:\fullAdderLoop:2:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|mult_v2:ALU_M|bitn_fullAdder:SUM0|bit1_fullAdder:\fullAdderLoop:3:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|mult_v2:ALU_M|bitn_fullAdder:SUM0|bit1_fullAdder:\fullAdderLoop:4:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|mult_v2:ALU_M|bitn_fullAdder:SUM0|bit1_fullAdder:\fullAdderLoop:5:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|mult_v2:ALU_M|bitn_fullAdder:SUM0|bit1_fullAdder:\fullAdderLoop:6:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|mult_v2:ALU_M|bitn_fullAdder:SUM0|bit1_fullAdder:\fullAdderLoop:7:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|mult_v2:ALU_M|bitn_fullAdder:SUM1
+A[0] => bit1_fulladder:fullAdder0.A
+A[1] => bit1_fulladder:fullAdderLoop:1:fullAdder_i.A
+A[2] => bit1_fulladder:fullAdderLoop:2:fullAdder_i.A
+A[3] => bit1_fulladder:fullAdderLoop:3:fullAdder_i.A
+A[4] => bit1_fulladder:fullAdderLoop:4:fullAdder_i.A
+A[5] => bit1_fulladder:fullAdderLoop:5:fullAdder_i.A
+A[6] => bit1_fulladder:fullAdderLoop:6:fullAdder_i.A
+A[7] => bit1_fulladder:fullAdderLoop:7:fullAdder_i.A
+B[0] => bit1_fulladder:fullAdder0.B
+B[1] => bit1_fulladder:fullAdderLoop:1:fullAdder_i.B
+B[2] => bit1_fulladder:fullAdderLoop:2:fullAdder_i.B
+B[3] => bit1_fulladder:fullAdderLoop:3:fullAdder_i.B
+B[4] => bit1_fulladder:fullAdderLoop:4:fullAdder_i.B
+B[5] => bit1_fulladder:fullAdderLoop:5:fullAdder_i.B
+B[6] => bit1_fulladder:fullAdderLoop:6:fullAdder_i.B
+B[7] => bit1_fulladder:fullAdderLoop:7:fullAdder_i.B
+Cin => bit1_fulladder:fullAdder0.Cin
+Cout <= bit1_fulladder:fullAdderLoop:7:fullAdder_i.Cout
+S[0] <= bit1_fulladder:fullAdder0.S
+S[1] <= bit1_fulladder:fullAdderLoop:1:fullAdder_i.S
+S[2] <= bit1_fulladder:fullAdderLoop:2:fullAdder_i.S
+S[3] <= bit1_fulladder:fullAdderLoop:3:fullAdder_i.S
+S[4] <= bit1_fulladder:fullAdderLoop:4:fullAdder_i.S
+S[5] <= bit1_fulladder:fullAdderLoop:5:fullAdder_i.S
+S[6] <= bit1_fulladder:fullAdderLoop:6:fullAdder_i.S
+S[7] <= bit1_fulladder:fullAdderLoop:7:fullAdder_i.S
+
+
+|Calculadora_Top|mult_v2:ALU_M|bitn_fullAdder:SUM1|bit1_fullAdder:fullAdder0
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|mult_v2:ALU_M|bitn_fullAdder:SUM1|bit1_fullAdder:\fullAdderLoop:1:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|mult_v2:ALU_M|bitn_fullAdder:SUM1|bit1_fullAdder:\fullAdderLoop:2:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|mult_v2:ALU_M|bitn_fullAdder:SUM1|bit1_fullAdder:\fullAdderLoop:3:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|mult_v2:ALU_M|bitn_fullAdder:SUM1|bit1_fullAdder:\fullAdderLoop:4:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|mult_v2:ALU_M|bitn_fullAdder:SUM1|bit1_fullAdder:\fullAdderLoop:5:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|mult_v2:ALU_M|bitn_fullAdder:SUM1|bit1_fullAdder:\fullAdderLoop:6:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|mult_v2:ALU_M|bitn_fullAdder:SUM1|bit1_fullAdder:\fullAdderLoop:7:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|mult_v2:ALU_M|bitn_fullAdder:SUM2
+A[0] => bit1_fulladder:fullAdder0.A
+A[1] => bit1_fulladder:fullAdderLoop:1:fullAdder_i.A
+A[2] => bit1_fulladder:fullAdderLoop:2:fullAdder_i.A
+A[3] => bit1_fulladder:fullAdderLoop:3:fullAdder_i.A
+A[4] => bit1_fulladder:fullAdderLoop:4:fullAdder_i.A
+A[5] => bit1_fulladder:fullAdderLoop:5:fullAdder_i.A
+A[6] => bit1_fulladder:fullAdderLoop:6:fullAdder_i.A
+A[7] => bit1_fulladder:fullAdderLoop:7:fullAdder_i.A
+B[0] => bit1_fulladder:fullAdder0.B
+B[1] => bit1_fulladder:fullAdderLoop:1:fullAdder_i.B
+B[2] => bit1_fulladder:fullAdderLoop:2:fullAdder_i.B
+B[3] => bit1_fulladder:fullAdderLoop:3:fullAdder_i.B
+B[4] => bit1_fulladder:fullAdderLoop:4:fullAdder_i.B
+B[5] => bit1_fulladder:fullAdderLoop:5:fullAdder_i.B
+B[6] => bit1_fulladder:fullAdderLoop:6:fullAdder_i.B
+B[7] => bit1_fulladder:fullAdderLoop:7:fullAdder_i.B
+Cin => bit1_fulladder:fullAdder0.Cin
+Cout <= bit1_fulladder:fullAdderLoop:7:fullAdder_i.Cout
+S[0] <= bit1_fulladder:fullAdder0.S
+S[1] <= bit1_fulladder:fullAdderLoop:1:fullAdder_i.S
+S[2] <= bit1_fulladder:fullAdderLoop:2:fullAdder_i.S
+S[3] <= bit1_fulladder:fullAdderLoop:3:fullAdder_i.S
+S[4] <= bit1_fulladder:fullAdderLoop:4:fullAdder_i.S
+S[5] <= bit1_fulladder:fullAdderLoop:5:fullAdder_i.S
+S[6] <= bit1_fulladder:fullAdderLoop:6:fullAdder_i.S
+S[7] <= bit1_fulladder:fullAdderLoop:7:fullAdder_i.S
+
+
+|Calculadora_Top|mult_v2:ALU_M|bitn_fullAdder:SUM2|bit1_fullAdder:fullAdder0
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|mult_v2:ALU_M|bitn_fullAdder:SUM2|bit1_fullAdder:\fullAdderLoop:1:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|mult_v2:ALU_M|bitn_fullAdder:SUM2|bit1_fullAdder:\fullAdderLoop:2:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|mult_v2:ALU_M|bitn_fullAdder:SUM2|bit1_fullAdder:\fullAdderLoop:3:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|mult_v2:ALU_M|bitn_fullAdder:SUM2|bit1_fullAdder:\fullAdderLoop:4:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|mult_v2:ALU_M|bitn_fullAdder:SUM2|bit1_fullAdder:\fullAdderLoop:5:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|mult_v2:ALU_M|bitn_fullAdder:SUM2|bit1_fullAdder:\fullAdderLoop:6:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|mult_v2:ALU_M|bitn_fullAdder:SUM2|bit1_fullAdder:\fullAdderLoop:7:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv
+A[0] => MOD0[0].DATAA
+A[0] => bitn_fulladder:SUB_70.A[0]
+A[1] => MOD0[1].DATAA
+A[1] => bitn_fulladder:SUB_70.A[1]
+A[2] => MOD0[2].DATAA
+A[2] => bitn_fulladder:SUB_70.A[2]
+A[3] => MOD0[3].DATAA
+A[3] => bitn_fulladder:SUB_70.A[3]
+A[4] => MOD0[4].DATAA
+A[4] => bitn_fulladder:SUB_70.A[4]
+A[5] => MOD0[5].DATAA
+A[5] => bitn_fulladder:SUB_70.A[5]
+A[6] => MOD0[6].DATAA
+A[6] => bitn_fulladder:SUB_70.A[6]
+A[7] => MOD0[7].DATAA
+A[7] => bitn_fulladder:SUB_70.A[7]
+A[8] => MOD0[8].DATAA
+A[8] => bitn_fulladder:SUB_70.A[8]
+D0[0] <= bitn_fulladder:SUM_COMP_U2.S[0]
+D0[1] <= bitn_fulladder:SUM_COMP_U2.S[1]
+D0[2] <= bitn_fulladder:SUM_COMP_U2.S[2]
+D0[3] <= bitn_fulladder:SUM_COMP_U2.S[3]
+D0[4] <= bitn_fulladder:SUM_COMP_U2.S[4]
+D0[5] <= bitn_fulladder:SUM_COMP_U2.S[5]
+D0[6] <= bitn_fulladder:SUM_COMP_U2.S[6]
+D0[7] <= bitn_fulladder:SUM_COMP_U2.S[7]
+D0[8] <= bitn_fulladder:SUM_COMP_U2.S[8]
+D1[0] <= bitn_fulladder:SUM_COMP_T2.S[0]
+D1[1] <= bitn_fulladder:SUM_COMP_T2.S[1]
+D1[2] <= bitn_fulladder:SUM_COMP_T2.S[2]
+D1[3] <= bitn_fulladder:SUM_COMP_T2.S[3]
+D1[4] <= bitn_fulladder:SUM_COMP_T2.S[4]
+D1[5] <= bitn_fulladder:SUM_COMP_T2.S[5]
+D1[6] <= bitn_fulladder:SUM_COMP_T2.S[6]
+D1[7] <= bitn_fulladder:SUM_COMP_T2.S[7]
+D1[8] <= bitn_fulladder:SUM_COMP_T2.S[8]
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_70
+A[0] => bit1_fulladder:fullAdder0.A
+A[1] => bit1_fulladder:fullAdderLoop:1:fullAdder_i.A
+A[2] => bit1_fulladder:fullAdderLoop:2:fullAdder_i.A
+A[3] => bit1_fulladder:fullAdderLoop:3:fullAdder_i.A
+A[4] => bit1_fulladder:fullAdderLoop:4:fullAdder_i.A
+A[5] => bit1_fulladder:fullAdderLoop:5:fullAdder_i.A
+A[6] => bit1_fulladder:fullAdderLoop:6:fullAdder_i.A
+A[7] => bit1_fulladder:fullAdderLoop:7:fullAdder_i.A
+A[8] => bit1_fulladder:fullAdderLoop:8:fullAdder_i.A
+B[0] => bit1_fulladder:fullAdder0.B
+B[1] => bit1_fulladder:fullAdderLoop:1:fullAdder_i.B
+B[2] => bit1_fulladder:fullAdderLoop:2:fullAdder_i.B
+B[3] => bit1_fulladder:fullAdderLoop:3:fullAdder_i.B
+B[4] => bit1_fulladder:fullAdderLoop:4:fullAdder_i.B
+B[5] => bit1_fulladder:fullAdderLoop:5:fullAdder_i.B
+B[6] => bit1_fulladder:fullAdderLoop:6:fullAdder_i.B
+B[7] => bit1_fulladder:fullAdderLoop:7:fullAdder_i.B
+B[8] => bit1_fulladder:fullAdderLoop:8:fullAdder_i.B
+Cin => bit1_fulladder:fullAdder0.Cin
+Cout <= bit1_fulladder:fullAdderLoop:8:fullAdder_i.Cout
+S[0] <= bit1_fulladder:fullAdder0.S
+S[1] <= bit1_fulladder:fullAdderLoop:1:fullAdder_i.S
+S[2] <= bit1_fulladder:fullAdderLoop:2:fullAdder_i.S
+S[3] <= bit1_fulladder:fullAdderLoop:3:fullAdder_i.S
+S[4] <= bit1_fulladder:fullAdderLoop:4:fullAdder_i.S
+S[5] <= bit1_fulladder:fullAdderLoop:5:fullAdder_i.S
+S[6] <= bit1_fulladder:fullAdderLoop:6:fullAdder_i.S
+S[7] <= bit1_fulladder:fullAdderLoop:7:fullAdder_i.S
+S[8] <= bit1_fulladder:fullAdderLoop:8:fullAdder_i.S
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_70|bit1_fullAdder:fullAdder0
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_70|bit1_fullAdder:\fullAdderLoop:1:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_70|bit1_fullAdder:\fullAdderLoop:2:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_70|bit1_fullAdder:\fullAdderLoop:3:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_70|bit1_fullAdder:\fullAdderLoop:4:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_70|bit1_fullAdder:\fullAdderLoop:5:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_70|bit1_fullAdder:\fullAdderLoop:6:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_70|bit1_fullAdder:\fullAdderLoop:7:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_70|bit1_fullAdder:\fullAdderLoop:8:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_40
+A[0] => bit1_fulladder:fullAdder0.A
+A[1] => bit1_fulladder:fullAdderLoop:1:fullAdder_i.A
+A[2] => bit1_fulladder:fullAdderLoop:2:fullAdder_i.A
+A[3] => bit1_fulladder:fullAdderLoop:3:fullAdder_i.A
+A[4] => bit1_fulladder:fullAdderLoop:4:fullAdder_i.A
+A[5] => bit1_fulladder:fullAdderLoop:5:fullAdder_i.A
+A[6] => bit1_fulladder:fullAdderLoop:6:fullAdder_i.A
+A[7] => bit1_fulladder:fullAdderLoop:7:fullAdder_i.A
+A[8] => bit1_fulladder:fullAdderLoop:8:fullAdder_i.A
+B[0] => bit1_fulladder:fullAdder0.B
+B[1] => bit1_fulladder:fullAdderLoop:1:fullAdder_i.B
+B[2] => bit1_fulladder:fullAdderLoop:2:fullAdder_i.B
+B[3] => bit1_fulladder:fullAdderLoop:3:fullAdder_i.B
+B[4] => bit1_fulladder:fullAdderLoop:4:fullAdder_i.B
+B[5] => bit1_fulladder:fullAdderLoop:5:fullAdder_i.B
+B[6] => bit1_fulladder:fullAdderLoop:6:fullAdder_i.B
+B[7] => bit1_fulladder:fullAdderLoop:7:fullAdder_i.B
+B[8] => bit1_fulladder:fullAdderLoop:8:fullAdder_i.B
+Cin => bit1_fulladder:fullAdder0.Cin
+Cout <= bit1_fulladder:fullAdderLoop:8:fullAdder_i.Cout
+S[0] <= bit1_fulladder:fullAdder0.S
+S[1] <= bit1_fulladder:fullAdderLoop:1:fullAdder_i.S
+S[2] <= bit1_fulladder:fullAdderLoop:2:fullAdder_i.S
+S[3] <= bit1_fulladder:fullAdderLoop:3:fullAdder_i.S
+S[4] <= bit1_fulladder:fullAdderLoop:4:fullAdder_i.S
+S[5] <= bit1_fulladder:fullAdderLoop:5:fullAdder_i.S
+S[6] <= bit1_fulladder:fullAdderLoop:6:fullAdder_i.S
+S[7] <= bit1_fulladder:fullAdderLoop:7:fullAdder_i.S
+S[8] <= bit1_fulladder:fullAdderLoop:8:fullAdder_i.S
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_40|bit1_fullAdder:fullAdder0
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_40|bit1_fullAdder:\fullAdderLoop:1:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_40|bit1_fullAdder:\fullAdderLoop:2:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_40|bit1_fullAdder:\fullAdderLoop:3:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_40|bit1_fullAdder:\fullAdderLoop:4:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_40|bit1_fullAdder:\fullAdderLoop:5:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_40|bit1_fullAdder:\fullAdderLoop:6:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_40|bit1_fullAdder:\fullAdderLoop:7:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_40|bit1_fullAdder:\fullAdderLoop:8:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_20
+A[0] => bit1_fulladder:fullAdder0.A
+A[1] => bit1_fulladder:fullAdderLoop:1:fullAdder_i.A
+A[2] => bit1_fulladder:fullAdderLoop:2:fullAdder_i.A
+A[3] => bit1_fulladder:fullAdderLoop:3:fullAdder_i.A
+A[4] => bit1_fulladder:fullAdderLoop:4:fullAdder_i.A
+A[5] => bit1_fulladder:fullAdderLoop:5:fullAdder_i.A
+A[6] => bit1_fulladder:fullAdderLoop:6:fullAdder_i.A
+A[7] => bit1_fulladder:fullAdderLoop:7:fullAdder_i.A
+A[8] => bit1_fulladder:fullAdderLoop:8:fullAdder_i.A
+B[0] => bit1_fulladder:fullAdder0.B
+B[1] => bit1_fulladder:fullAdderLoop:1:fullAdder_i.B
+B[2] => bit1_fulladder:fullAdderLoop:2:fullAdder_i.B
+B[3] => bit1_fulladder:fullAdderLoop:3:fullAdder_i.B
+B[4] => bit1_fulladder:fullAdderLoop:4:fullAdder_i.B
+B[5] => bit1_fulladder:fullAdderLoop:5:fullAdder_i.B
+B[6] => bit1_fulladder:fullAdderLoop:6:fullAdder_i.B
+B[7] => bit1_fulladder:fullAdderLoop:7:fullAdder_i.B
+B[8] => bit1_fulladder:fullAdderLoop:8:fullAdder_i.B
+Cin => bit1_fulladder:fullAdder0.Cin
+Cout <= bit1_fulladder:fullAdderLoop:8:fullAdder_i.Cout
+S[0] <= bit1_fulladder:fullAdder0.S
+S[1] <= bit1_fulladder:fullAdderLoop:1:fullAdder_i.S
+S[2] <= bit1_fulladder:fullAdderLoop:2:fullAdder_i.S
+S[3] <= bit1_fulladder:fullAdderLoop:3:fullAdder_i.S
+S[4] <= bit1_fulladder:fullAdderLoop:4:fullAdder_i.S
+S[5] <= bit1_fulladder:fullAdderLoop:5:fullAdder_i.S
+S[6] <= bit1_fulladder:fullAdderLoop:6:fullAdder_i.S
+S[7] <= bit1_fulladder:fullAdderLoop:7:fullAdder_i.S
+S[8] <= bit1_fulladder:fullAdderLoop:8:fullAdder_i.S
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_20|bit1_fullAdder:fullAdder0
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_20|bit1_fullAdder:\fullAdderLoop:1:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_20|bit1_fullAdder:\fullAdderLoop:2:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_20|bit1_fullAdder:\fullAdderLoop:3:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_20|bit1_fullAdder:\fullAdderLoop:4:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_20|bit1_fullAdder:\fullAdderLoop:5:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_20|bit1_fullAdder:\fullAdderLoop:6:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_20|bit1_fullAdder:\fullAdderLoop:7:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_20|bit1_fullAdder:\fullAdderLoop:8:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_10
+A[0] => bit1_fulladder:fullAdder0.A
+A[1] => bit1_fulladder:fullAdderLoop:1:fullAdder_i.A
+A[2] => bit1_fulladder:fullAdderLoop:2:fullAdder_i.A
+A[3] => bit1_fulladder:fullAdderLoop:3:fullAdder_i.A
+A[4] => bit1_fulladder:fullAdderLoop:4:fullAdder_i.A
+A[5] => bit1_fulladder:fullAdderLoop:5:fullAdder_i.A
+A[6] => bit1_fulladder:fullAdderLoop:6:fullAdder_i.A
+A[7] => bit1_fulladder:fullAdderLoop:7:fullAdder_i.A
+A[8] => bit1_fulladder:fullAdderLoop:8:fullAdder_i.A
+B[0] => bit1_fulladder:fullAdder0.B
+B[1] => bit1_fulladder:fullAdderLoop:1:fullAdder_i.B
+B[2] => bit1_fulladder:fullAdderLoop:2:fullAdder_i.B
+B[3] => bit1_fulladder:fullAdderLoop:3:fullAdder_i.B
+B[4] => bit1_fulladder:fullAdderLoop:4:fullAdder_i.B
+B[5] => bit1_fulladder:fullAdderLoop:5:fullAdder_i.B
+B[6] => bit1_fulladder:fullAdderLoop:6:fullAdder_i.B
+B[7] => bit1_fulladder:fullAdderLoop:7:fullAdder_i.B
+B[8] => bit1_fulladder:fullAdderLoop:8:fullAdder_i.B
+Cin => bit1_fulladder:fullAdder0.Cin
+Cout <= bit1_fulladder:fullAdderLoop:8:fullAdder_i.Cout
+S[0] <= bit1_fulladder:fullAdder0.S
+S[1] <= bit1_fulladder:fullAdderLoop:1:fullAdder_i.S
+S[2] <= bit1_fulladder:fullAdderLoop:2:fullAdder_i.S
+S[3] <= bit1_fulladder:fullAdderLoop:3:fullAdder_i.S
+S[4] <= bit1_fulladder:fullAdderLoop:4:fullAdder_i.S
+S[5] <= bit1_fulladder:fullAdderLoop:5:fullAdder_i.S
+S[6] <= bit1_fulladder:fullAdderLoop:6:fullAdder_i.S
+S[7] <= bit1_fulladder:fullAdderLoop:7:fullAdder_i.S
+S[8] <= bit1_fulladder:fullAdderLoop:8:fullAdder_i.S
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_10|bit1_fullAdder:fullAdder0
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_10|bit1_fullAdder:\fullAdderLoop:1:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_10|bit1_fullAdder:\fullAdderLoop:2:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_10|bit1_fullAdder:\fullAdderLoop:3:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_10|bit1_fullAdder:\fullAdderLoop:4:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_10|bit1_fullAdder:\fullAdderLoop:5:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_10|bit1_fullAdder:\fullAdderLoop:6:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_10|bit1_fullAdder:\fullAdderLoop:7:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_10|bit1_fullAdder:\fullAdderLoop:8:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_7
+A[0] => bit1_fulladder:fullAdder0.A
+A[1] => bit1_fulladder:fullAdderLoop:1:fullAdder_i.A
+A[2] => bit1_fulladder:fullAdderLoop:2:fullAdder_i.A
+A[3] => bit1_fulladder:fullAdderLoop:3:fullAdder_i.A
+A[4] => bit1_fulladder:fullAdderLoop:4:fullAdder_i.A
+A[5] => bit1_fulladder:fullAdderLoop:5:fullAdder_i.A
+A[6] => bit1_fulladder:fullAdderLoop:6:fullAdder_i.A
+A[7] => bit1_fulladder:fullAdderLoop:7:fullAdder_i.A
+A[8] => bit1_fulladder:fullAdderLoop:8:fullAdder_i.A
+B[0] => bit1_fulladder:fullAdder0.B
+B[1] => bit1_fulladder:fullAdderLoop:1:fullAdder_i.B
+B[2] => bit1_fulladder:fullAdderLoop:2:fullAdder_i.B
+B[3] => bit1_fulladder:fullAdderLoop:3:fullAdder_i.B
+B[4] => bit1_fulladder:fullAdderLoop:4:fullAdder_i.B
+B[5] => bit1_fulladder:fullAdderLoop:5:fullAdder_i.B
+B[6] => bit1_fulladder:fullAdderLoop:6:fullAdder_i.B
+B[7] => bit1_fulladder:fullAdderLoop:7:fullAdder_i.B
+B[8] => bit1_fulladder:fullAdderLoop:8:fullAdder_i.B
+Cin => bit1_fulladder:fullAdder0.Cin
+Cout <= bit1_fulladder:fullAdderLoop:8:fullAdder_i.Cout
+S[0] <= bit1_fulladder:fullAdder0.S
+S[1] <= bit1_fulladder:fullAdderLoop:1:fullAdder_i.S
+S[2] <= bit1_fulladder:fullAdderLoop:2:fullAdder_i.S
+S[3] <= bit1_fulladder:fullAdderLoop:3:fullAdder_i.S
+S[4] <= bit1_fulladder:fullAdderLoop:4:fullAdder_i.S
+S[5] <= bit1_fulladder:fullAdderLoop:5:fullAdder_i.S
+S[6] <= bit1_fulladder:fullAdderLoop:6:fullAdder_i.S
+S[7] <= bit1_fulladder:fullAdderLoop:7:fullAdder_i.S
+S[8] <= bit1_fulladder:fullAdderLoop:8:fullAdder_i.S
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_7|bit1_fullAdder:fullAdder0
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_7|bit1_fullAdder:\fullAdderLoop:1:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_7|bit1_fullAdder:\fullAdderLoop:2:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_7|bit1_fullAdder:\fullAdderLoop:3:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_7|bit1_fullAdder:\fullAdderLoop:4:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_7|bit1_fullAdder:\fullAdderLoop:5:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_7|bit1_fullAdder:\fullAdderLoop:6:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_7|bit1_fullAdder:\fullAdderLoop:7:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_7|bit1_fullAdder:\fullAdderLoop:8:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_4
+A[0] => bit1_fulladder:fullAdder0.A
+A[1] => bit1_fulladder:fullAdderLoop:1:fullAdder_i.A
+A[2] => bit1_fulladder:fullAdderLoop:2:fullAdder_i.A
+A[3] => bit1_fulladder:fullAdderLoop:3:fullAdder_i.A
+A[4] => bit1_fulladder:fullAdderLoop:4:fullAdder_i.A
+A[5] => bit1_fulladder:fullAdderLoop:5:fullAdder_i.A
+A[6] => bit1_fulladder:fullAdderLoop:6:fullAdder_i.A
+A[7] => bit1_fulladder:fullAdderLoop:7:fullAdder_i.A
+A[8] => bit1_fulladder:fullAdderLoop:8:fullAdder_i.A
+B[0] => bit1_fulladder:fullAdder0.B
+B[1] => bit1_fulladder:fullAdderLoop:1:fullAdder_i.B
+B[2] => bit1_fulladder:fullAdderLoop:2:fullAdder_i.B
+B[3] => bit1_fulladder:fullAdderLoop:3:fullAdder_i.B
+B[4] => bit1_fulladder:fullAdderLoop:4:fullAdder_i.B
+B[5] => bit1_fulladder:fullAdderLoop:5:fullAdder_i.B
+B[6] => bit1_fulladder:fullAdderLoop:6:fullAdder_i.B
+B[7] => bit1_fulladder:fullAdderLoop:7:fullAdder_i.B
+B[8] => bit1_fulladder:fullAdderLoop:8:fullAdder_i.B
+Cin => bit1_fulladder:fullAdder0.Cin
+Cout <= bit1_fulladder:fullAdderLoop:8:fullAdder_i.Cout
+S[0] <= bit1_fulladder:fullAdder0.S
+S[1] <= bit1_fulladder:fullAdderLoop:1:fullAdder_i.S
+S[2] <= bit1_fulladder:fullAdderLoop:2:fullAdder_i.S
+S[3] <= bit1_fulladder:fullAdderLoop:3:fullAdder_i.S
+S[4] <= bit1_fulladder:fullAdderLoop:4:fullAdder_i.S
+S[5] <= bit1_fulladder:fullAdderLoop:5:fullAdder_i.S
+S[6] <= bit1_fulladder:fullAdderLoop:6:fullAdder_i.S
+S[7] <= bit1_fulladder:fullAdderLoop:7:fullAdder_i.S
+S[8] <= bit1_fulladder:fullAdderLoop:8:fullAdder_i.S
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_4|bit1_fullAdder:fullAdder0
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_4|bit1_fullAdder:\fullAdderLoop:1:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_4|bit1_fullAdder:\fullAdderLoop:2:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_4|bit1_fullAdder:\fullAdderLoop:3:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_4|bit1_fullAdder:\fullAdderLoop:4:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_4|bit1_fullAdder:\fullAdderLoop:5:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_4|bit1_fullAdder:\fullAdderLoop:6:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_4|bit1_fullAdder:\fullAdderLoop:7:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_4|bit1_fullAdder:\fullAdderLoop:8:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_2
+A[0] => bit1_fulladder:fullAdder0.A
+A[1] => bit1_fulladder:fullAdderLoop:1:fullAdder_i.A
+A[2] => bit1_fulladder:fullAdderLoop:2:fullAdder_i.A
+A[3] => bit1_fulladder:fullAdderLoop:3:fullAdder_i.A
+A[4] => bit1_fulladder:fullAdderLoop:4:fullAdder_i.A
+A[5] => bit1_fulladder:fullAdderLoop:5:fullAdder_i.A
+A[6] => bit1_fulladder:fullAdderLoop:6:fullAdder_i.A
+A[7] => bit1_fulladder:fullAdderLoop:7:fullAdder_i.A
+A[8] => bit1_fulladder:fullAdderLoop:8:fullAdder_i.A
+B[0] => bit1_fulladder:fullAdder0.B
+B[1] => bit1_fulladder:fullAdderLoop:1:fullAdder_i.B
+B[2] => bit1_fulladder:fullAdderLoop:2:fullAdder_i.B
+B[3] => bit1_fulladder:fullAdderLoop:3:fullAdder_i.B
+B[4] => bit1_fulladder:fullAdderLoop:4:fullAdder_i.B
+B[5] => bit1_fulladder:fullAdderLoop:5:fullAdder_i.B
+B[6] => bit1_fulladder:fullAdderLoop:6:fullAdder_i.B
+B[7] => bit1_fulladder:fullAdderLoop:7:fullAdder_i.B
+B[8] => bit1_fulladder:fullAdderLoop:8:fullAdder_i.B
+Cin => bit1_fulladder:fullAdder0.Cin
+Cout <= bit1_fulladder:fullAdderLoop:8:fullAdder_i.Cout
+S[0] <= bit1_fulladder:fullAdder0.S
+S[1] <= bit1_fulladder:fullAdderLoop:1:fullAdder_i.S
+S[2] <= bit1_fulladder:fullAdderLoop:2:fullAdder_i.S
+S[3] <= bit1_fulladder:fullAdderLoop:3:fullAdder_i.S
+S[4] <= bit1_fulladder:fullAdderLoop:4:fullAdder_i.S
+S[5] <= bit1_fulladder:fullAdderLoop:5:fullAdder_i.S
+S[6] <= bit1_fulladder:fullAdderLoop:6:fullAdder_i.S
+S[7] <= bit1_fulladder:fullAdderLoop:7:fullAdder_i.S
+S[8] <= bit1_fulladder:fullAdderLoop:8:fullAdder_i.S
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_2|bit1_fullAdder:fullAdder0
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_2|bit1_fullAdder:\fullAdderLoop:1:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_2|bit1_fullAdder:\fullAdderLoop:2:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_2|bit1_fullAdder:\fullAdderLoop:3:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_2|bit1_fullAdder:\fullAdderLoop:4:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_2|bit1_fullAdder:\fullAdderLoop:5:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_2|bit1_fullAdder:\fullAdderLoop:6:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_2|bit1_fullAdder:\fullAdderLoop:7:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_2|bit1_fullAdder:\fullAdderLoop:8:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_1
+A[0] => bit1_fulladder:fullAdder0.A
+A[1] => bit1_fulladder:fullAdderLoop:1:fullAdder_i.A
+A[2] => bit1_fulladder:fullAdderLoop:2:fullAdder_i.A
+A[3] => bit1_fulladder:fullAdderLoop:3:fullAdder_i.A
+A[4] => bit1_fulladder:fullAdderLoop:4:fullAdder_i.A
+A[5] => bit1_fulladder:fullAdderLoop:5:fullAdder_i.A
+A[6] => bit1_fulladder:fullAdderLoop:6:fullAdder_i.A
+A[7] => bit1_fulladder:fullAdderLoop:7:fullAdder_i.A
+A[8] => bit1_fulladder:fullAdderLoop:8:fullAdder_i.A
+B[0] => bit1_fulladder:fullAdder0.B
+B[1] => bit1_fulladder:fullAdderLoop:1:fullAdder_i.B
+B[2] => bit1_fulladder:fullAdderLoop:2:fullAdder_i.B
+B[3] => bit1_fulladder:fullAdderLoop:3:fullAdder_i.B
+B[4] => bit1_fulladder:fullAdderLoop:4:fullAdder_i.B
+B[5] => bit1_fulladder:fullAdderLoop:5:fullAdder_i.B
+B[6] => bit1_fulladder:fullAdderLoop:6:fullAdder_i.B
+B[7] => bit1_fulladder:fullAdderLoop:7:fullAdder_i.B
+B[8] => bit1_fulladder:fullAdderLoop:8:fullAdder_i.B
+Cin => bit1_fulladder:fullAdder0.Cin
+Cout <= bit1_fulladder:fullAdderLoop:8:fullAdder_i.Cout
+S[0] <= bit1_fulladder:fullAdder0.S
+S[1] <= bit1_fulladder:fullAdderLoop:1:fullAdder_i.S
+S[2] <= bit1_fulladder:fullAdderLoop:2:fullAdder_i.S
+S[3] <= bit1_fulladder:fullAdderLoop:3:fullAdder_i.S
+S[4] <= bit1_fulladder:fullAdderLoop:4:fullAdder_i.S
+S[5] <= bit1_fulladder:fullAdderLoop:5:fullAdder_i.S
+S[6] <= bit1_fulladder:fullAdderLoop:6:fullAdder_i.S
+S[7] <= bit1_fulladder:fullAdderLoop:7:fullAdder_i.S
+S[8] <= bit1_fulladder:fullAdderLoop:8:fullAdder_i.S
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_1|bit1_fullAdder:fullAdder0
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_1|bit1_fullAdder:\fullAdderLoop:1:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_1|bit1_fullAdder:\fullAdderLoop:2:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_1|bit1_fullAdder:\fullAdderLoop:3:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_1|bit1_fullAdder:\fullAdderLoop:4:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_1|bit1_fullAdder:\fullAdderLoop:5:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_1|bit1_fullAdder:\fullAdderLoop:6:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_1|bit1_fullAdder:\fullAdderLoop:7:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUB_1|bit1_fullAdder:\fullAdderLoop:8:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUM_COMP_T0
+A[0] => bit1_fulladder:fullAdder0.A
+A[1] => bit1_fulladder:fullAdderLoop:1:fullAdder_i.A
+A[2] => bit1_fulladder:fullAdderLoop:2:fullAdder_i.A
+A[3] => bit1_fulladder:fullAdderLoop:3:fullAdder_i.A
+A[4] => bit1_fulladder:fullAdderLoop:4:fullAdder_i.A
+A[5] => bit1_fulladder:fullAdderLoop:5:fullAdder_i.A
+A[6] => bit1_fulladder:fullAdderLoop:6:fullAdder_i.A
+A[7] => bit1_fulladder:fullAdderLoop:7:fullAdder_i.A
+A[8] => bit1_fulladder:fullAdderLoop:8:fullAdder_i.A
+B[0] => bit1_fulladder:fullAdder0.B
+B[1] => bit1_fulladder:fullAdderLoop:1:fullAdder_i.B
+B[2] => bit1_fulladder:fullAdderLoop:2:fullAdder_i.B
+B[3] => bit1_fulladder:fullAdderLoop:3:fullAdder_i.B
+B[4] => bit1_fulladder:fullAdderLoop:4:fullAdder_i.B
+B[5] => bit1_fulladder:fullAdderLoop:5:fullAdder_i.B
+B[6] => bit1_fulladder:fullAdderLoop:6:fullAdder_i.B
+B[7] => bit1_fulladder:fullAdderLoop:7:fullAdder_i.B
+B[8] => bit1_fulladder:fullAdderLoop:8:fullAdder_i.B
+Cin => bit1_fulladder:fullAdder0.Cin
+Cout <= bit1_fulladder:fullAdderLoop:8:fullAdder_i.Cout
+S[0] <= bit1_fulladder:fullAdder0.S
+S[1] <= bit1_fulladder:fullAdderLoop:1:fullAdder_i.S
+S[2] <= bit1_fulladder:fullAdderLoop:2:fullAdder_i.S
+S[3] <= bit1_fulladder:fullAdderLoop:3:fullAdder_i.S
+S[4] <= bit1_fulladder:fullAdderLoop:4:fullAdder_i.S
+S[5] <= bit1_fulladder:fullAdderLoop:5:fullAdder_i.S
+S[6] <= bit1_fulladder:fullAdderLoop:6:fullAdder_i.S
+S[7] <= bit1_fulladder:fullAdderLoop:7:fullAdder_i.S
+S[8] <= bit1_fulladder:fullAdderLoop:8:fullAdder_i.S
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUM_COMP_T0|bit1_fullAdder:fullAdder0
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUM_COMP_T0|bit1_fullAdder:\fullAdderLoop:1:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUM_COMP_T0|bit1_fullAdder:\fullAdderLoop:2:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUM_COMP_T0|bit1_fullAdder:\fullAdderLoop:3:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUM_COMP_T0|bit1_fullAdder:\fullAdderLoop:4:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUM_COMP_T0|bit1_fullAdder:\fullAdderLoop:5:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUM_COMP_T0|bit1_fullAdder:\fullAdderLoop:6:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUM_COMP_T0|bit1_fullAdder:\fullAdderLoop:7:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUM_COMP_T0|bit1_fullAdder:\fullAdderLoop:8:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUM_COMP_T1
+A[0] => bit1_fulladder:fullAdder0.A
+A[1] => bit1_fulladder:fullAdderLoop:1:fullAdder_i.A
+A[2] => bit1_fulladder:fullAdderLoop:2:fullAdder_i.A
+A[3] => bit1_fulladder:fullAdderLoop:3:fullAdder_i.A
+A[4] => bit1_fulladder:fullAdderLoop:4:fullAdder_i.A
+A[5] => bit1_fulladder:fullAdderLoop:5:fullAdder_i.A
+A[6] => bit1_fulladder:fullAdderLoop:6:fullAdder_i.A
+A[7] => bit1_fulladder:fullAdderLoop:7:fullAdder_i.A
+A[8] => bit1_fulladder:fullAdderLoop:8:fullAdder_i.A
+B[0] => bit1_fulladder:fullAdder0.B
+B[1] => bit1_fulladder:fullAdderLoop:1:fullAdder_i.B
+B[2] => bit1_fulladder:fullAdderLoop:2:fullAdder_i.B
+B[3] => bit1_fulladder:fullAdderLoop:3:fullAdder_i.B
+B[4] => bit1_fulladder:fullAdderLoop:4:fullAdder_i.B
+B[5] => bit1_fulladder:fullAdderLoop:5:fullAdder_i.B
+B[6] => bit1_fulladder:fullAdderLoop:6:fullAdder_i.B
+B[7] => bit1_fulladder:fullAdderLoop:7:fullAdder_i.B
+B[8] => bit1_fulladder:fullAdderLoop:8:fullAdder_i.B
+Cin => bit1_fulladder:fullAdder0.Cin
+Cout <= bit1_fulladder:fullAdderLoop:8:fullAdder_i.Cout
+S[0] <= bit1_fulladder:fullAdder0.S
+S[1] <= bit1_fulladder:fullAdderLoop:1:fullAdder_i.S
+S[2] <= bit1_fulladder:fullAdderLoop:2:fullAdder_i.S
+S[3] <= bit1_fulladder:fullAdderLoop:3:fullAdder_i.S
+S[4] <= bit1_fulladder:fullAdderLoop:4:fullAdder_i.S
+S[5] <= bit1_fulladder:fullAdderLoop:5:fullAdder_i.S
+S[6] <= bit1_fulladder:fullAdderLoop:6:fullAdder_i.S
+S[7] <= bit1_fulladder:fullAdderLoop:7:fullAdder_i.S
+S[8] <= bit1_fulladder:fullAdderLoop:8:fullAdder_i.S
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUM_COMP_T1|bit1_fullAdder:fullAdder0
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUM_COMP_T1|bit1_fullAdder:\fullAdderLoop:1:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUM_COMP_T1|bit1_fullAdder:\fullAdderLoop:2:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUM_COMP_T1|bit1_fullAdder:\fullAdderLoop:3:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUM_COMP_T1|bit1_fullAdder:\fullAdderLoop:4:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUM_COMP_T1|bit1_fullAdder:\fullAdderLoop:5:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUM_COMP_T1|bit1_fullAdder:\fullAdderLoop:6:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUM_COMP_T1|bit1_fullAdder:\fullAdderLoop:7:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUM_COMP_T1|bit1_fullAdder:\fullAdderLoop:8:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUM_COMP_T2
+A[0] => bit1_fulladder:fullAdder0.A
+A[1] => bit1_fulladder:fullAdderLoop:1:fullAdder_i.A
+A[2] => bit1_fulladder:fullAdderLoop:2:fullAdder_i.A
+A[3] => bit1_fulladder:fullAdderLoop:3:fullAdder_i.A
+A[4] => bit1_fulladder:fullAdderLoop:4:fullAdder_i.A
+A[5] => bit1_fulladder:fullAdderLoop:5:fullAdder_i.A
+A[6] => bit1_fulladder:fullAdderLoop:6:fullAdder_i.A
+A[7] => bit1_fulladder:fullAdderLoop:7:fullAdder_i.A
+A[8] => bit1_fulladder:fullAdderLoop:8:fullAdder_i.A
+B[0] => bit1_fulladder:fullAdder0.B
+B[1] => bit1_fulladder:fullAdderLoop:1:fullAdder_i.B
+B[2] => bit1_fulladder:fullAdderLoop:2:fullAdder_i.B
+B[3] => bit1_fulladder:fullAdderLoop:3:fullAdder_i.B
+B[4] => bit1_fulladder:fullAdderLoop:4:fullAdder_i.B
+B[5] => bit1_fulladder:fullAdderLoop:5:fullAdder_i.B
+B[6] => bit1_fulladder:fullAdderLoop:6:fullAdder_i.B
+B[7] => bit1_fulladder:fullAdderLoop:7:fullAdder_i.B
+B[8] => bit1_fulladder:fullAdderLoop:8:fullAdder_i.B
+Cin => bit1_fulladder:fullAdder0.Cin
+Cout <= bit1_fulladder:fullAdderLoop:8:fullAdder_i.Cout
+S[0] <= bit1_fulladder:fullAdder0.S
+S[1] <= bit1_fulladder:fullAdderLoop:1:fullAdder_i.S
+S[2] <= bit1_fulladder:fullAdderLoop:2:fullAdder_i.S
+S[3] <= bit1_fulladder:fullAdderLoop:3:fullAdder_i.S
+S[4] <= bit1_fulladder:fullAdderLoop:4:fullAdder_i.S
+S[5] <= bit1_fulladder:fullAdderLoop:5:fullAdder_i.S
+S[6] <= bit1_fulladder:fullAdderLoop:6:fullAdder_i.S
+S[7] <= bit1_fulladder:fullAdderLoop:7:fullAdder_i.S
+S[8] <= bit1_fulladder:fullAdderLoop:8:fullAdder_i.S
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUM_COMP_T2|bit1_fullAdder:fullAdder0
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUM_COMP_T2|bit1_fullAdder:\fullAdderLoop:1:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUM_COMP_T2|bit1_fullAdder:\fullAdderLoop:2:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUM_COMP_T2|bit1_fullAdder:\fullAdderLoop:3:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUM_COMP_T2|bit1_fullAdder:\fullAdderLoop:4:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUM_COMP_T2|bit1_fullAdder:\fullAdderLoop:5:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUM_COMP_T2|bit1_fullAdder:\fullAdderLoop:6:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUM_COMP_T2|bit1_fullAdder:\fullAdderLoop:7:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUM_COMP_T2|bit1_fullAdder:\fullAdderLoop:8:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUM_COMP_U0
+A[0] => bit1_fulladder:fullAdder0.A
+A[1] => bit1_fulladder:fullAdderLoop:1:fullAdder_i.A
+A[2] => bit1_fulladder:fullAdderLoop:2:fullAdder_i.A
+A[3] => bit1_fulladder:fullAdderLoop:3:fullAdder_i.A
+A[4] => bit1_fulladder:fullAdderLoop:4:fullAdder_i.A
+A[5] => bit1_fulladder:fullAdderLoop:5:fullAdder_i.A
+A[6] => bit1_fulladder:fullAdderLoop:6:fullAdder_i.A
+A[7] => bit1_fulladder:fullAdderLoop:7:fullAdder_i.A
+A[8] => bit1_fulladder:fullAdderLoop:8:fullAdder_i.A
+B[0] => bit1_fulladder:fullAdder0.B
+B[1] => bit1_fulladder:fullAdderLoop:1:fullAdder_i.B
+B[2] => bit1_fulladder:fullAdderLoop:2:fullAdder_i.B
+B[3] => bit1_fulladder:fullAdderLoop:3:fullAdder_i.B
+B[4] => bit1_fulladder:fullAdderLoop:4:fullAdder_i.B
+B[5] => bit1_fulladder:fullAdderLoop:5:fullAdder_i.B
+B[6] => bit1_fulladder:fullAdderLoop:6:fullAdder_i.B
+B[7] => bit1_fulladder:fullAdderLoop:7:fullAdder_i.B
+B[8] => bit1_fulladder:fullAdderLoop:8:fullAdder_i.B
+Cin => bit1_fulladder:fullAdder0.Cin
+Cout <= bit1_fulladder:fullAdderLoop:8:fullAdder_i.Cout
+S[0] <= bit1_fulladder:fullAdder0.S
+S[1] <= bit1_fulladder:fullAdderLoop:1:fullAdder_i.S
+S[2] <= bit1_fulladder:fullAdderLoop:2:fullAdder_i.S
+S[3] <= bit1_fulladder:fullAdderLoop:3:fullAdder_i.S
+S[4] <= bit1_fulladder:fullAdderLoop:4:fullAdder_i.S
+S[5] <= bit1_fulladder:fullAdderLoop:5:fullAdder_i.S
+S[6] <= bit1_fulladder:fullAdderLoop:6:fullAdder_i.S
+S[7] <= bit1_fulladder:fullAdderLoop:7:fullAdder_i.S
+S[8] <= bit1_fulladder:fullAdderLoop:8:fullAdder_i.S
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUM_COMP_U0|bit1_fullAdder:fullAdder0
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUM_COMP_U0|bit1_fullAdder:\fullAdderLoop:1:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUM_COMP_U0|bit1_fullAdder:\fullAdderLoop:2:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUM_COMP_U0|bit1_fullAdder:\fullAdderLoop:3:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUM_COMP_U0|bit1_fullAdder:\fullAdderLoop:4:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUM_COMP_U0|bit1_fullAdder:\fullAdderLoop:5:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUM_COMP_U0|bit1_fullAdder:\fullAdderLoop:6:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUM_COMP_U0|bit1_fullAdder:\fullAdderLoop:7:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUM_COMP_U0|bit1_fullAdder:\fullAdderLoop:8:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUM_COMP_U1
+A[0] => bit1_fulladder:fullAdder0.A
+A[1] => bit1_fulladder:fullAdderLoop:1:fullAdder_i.A
+A[2] => bit1_fulladder:fullAdderLoop:2:fullAdder_i.A
+A[3] => bit1_fulladder:fullAdderLoop:3:fullAdder_i.A
+A[4] => bit1_fulladder:fullAdderLoop:4:fullAdder_i.A
+A[5] => bit1_fulladder:fullAdderLoop:5:fullAdder_i.A
+A[6] => bit1_fulladder:fullAdderLoop:6:fullAdder_i.A
+A[7] => bit1_fulladder:fullAdderLoop:7:fullAdder_i.A
+A[8] => bit1_fulladder:fullAdderLoop:8:fullAdder_i.A
+B[0] => bit1_fulladder:fullAdder0.B
+B[1] => bit1_fulladder:fullAdderLoop:1:fullAdder_i.B
+B[2] => bit1_fulladder:fullAdderLoop:2:fullAdder_i.B
+B[3] => bit1_fulladder:fullAdderLoop:3:fullAdder_i.B
+B[4] => bit1_fulladder:fullAdderLoop:4:fullAdder_i.B
+B[5] => bit1_fulladder:fullAdderLoop:5:fullAdder_i.B
+B[6] => bit1_fulladder:fullAdderLoop:6:fullAdder_i.B
+B[7] => bit1_fulladder:fullAdderLoop:7:fullAdder_i.B
+B[8] => bit1_fulladder:fullAdderLoop:8:fullAdder_i.B
+Cin => bit1_fulladder:fullAdder0.Cin
+Cout <= bit1_fulladder:fullAdderLoop:8:fullAdder_i.Cout
+S[0] <= bit1_fulladder:fullAdder0.S
+S[1] <= bit1_fulladder:fullAdderLoop:1:fullAdder_i.S
+S[2] <= bit1_fulladder:fullAdderLoop:2:fullAdder_i.S
+S[3] <= bit1_fulladder:fullAdderLoop:3:fullAdder_i.S
+S[4] <= bit1_fulladder:fullAdderLoop:4:fullAdder_i.S
+S[5] <= bit1_fulladder:fullAdderLoop:5:fullAdder_i.S
+S[6] <= bit1_fulladder:fullAdderLoop:6:fullAdder_i.S
+S[7] <= bit1_fulladder:fullAdderLoop:7:fullAdder_i.S
+S[8] <= bit1_fulladder:fullAdderLoop:8:fullAdder_i.S
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUM_COMP_U1|bit1_fullAdder:fullAdder0
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUM_COMP_U1|bit1_fullAdder:\fullAdderLoop:1:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUM_COMP_U1|bit1_fullAdder:\fullAdderLoop:2:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUM_COMP_U1|bit1_fullAdder:\fullAdderLoop:3:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUM_COMP_U1|bit1_fullAdder:\fullAdderLoop:4:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUM_COMP_U1|bit1_fullAdder:\fullAdderLoop:5:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUM_COMP_U1|bit1_fullAdder:\fullAdderLoop:6:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUM_COMP_U1|bit1_fullAdder:\fullAdderLoop:7:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUM_COMP_U1|bit1_fullAdder:\fullAdderLoop:8:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUM_COMP_U2
+A[0] => bit1_fulladder:fullAdder0.A
+A[1] => bit1_fulladder:fullAdderLoop:1:fullAdder_i.A
+A[2] => bit1_fulladder:fullAdderLoop:2:fullAdder_i.A
+A[3] => bit1_fulladder:fullAdderLoop:3:fullAdder_i.A
+A[4] => bit1_fulladder:fullAdderLoop:4:fullAdder_i.A
+A[5] => bit1_fulladder:fullAdderLoop:5:fullAdder_i.A
+A[6] => bit1_fulladder:fullAdderLoop:6:fullAdder_i.A
+A[7] => bit1_fulladder:fullAdderLoop:7:fullAdder_i.A
+A[8] => bit1_fulladder:fullAdderLoop:8:fullAdder_i.A
+B[0] => bit1_fulladder:fullAdder0.B
+B[1] => bit1_fulladder:fullAdderLoop:1:fullAdder_i.B
+B[2] => bit1_fulladder:fullAdderLoop:2:fullAdder_i.B
+B[3] => bit1_fulladder:fullAdderLoop:3:fullAdder_i.B
+B[4] => bit1_fulladder:fullAdderLoop:4:fullAdder_i.B
+B[5] => bit1_fulladder:fullAdderLoop:5:fullAdder_i.B
+B[6] => bit1_fulladder:fullAdderLoop:6:fullAdder_i.B
+B[7] => bit1_fulladder:fullAdderLoop:7:fullAdder_i.B
+B[8] => bit1_fulladder:fullAdderLoop:8:fullAdder_i.B
+Cin => bit1_fulladder:fullAdder0.Cin
+Cout <= bit1_fulladder:fullAdderLoop:8:fullAdder_i.Cout
+S[0] <= bit1_fulladder:fullAdder0.S
+S[1] <= bit1_fulladder:fullAdderLoop:1:fullAdder_i.S
+S[2] <= bit1_fulladder:fullAdderLoop:2:fullAdder_i.S
+S[3] <= bit1_fulladder:fullAdderLoop:3:fullAdder_i.S
+S[4] <= bit1_fulladder:fullAdderLoop:4:fullAdder_i.S
+S[5] <= bit1_fulladder:fullAdderLoop:5:fullAdder_i.S
+S[6] <= bit1_fulladder:fullAdderLoop:6:fullAdder_i.S
+S[7] <= bit1_fulladder:fullAdderLoop:7:fullAdder_i.S
+S[8] <= bit1_fulladder:fullAdderLoop:8:fullAdder_i.S
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUM_COMP_U2|bit1_fullAdder:fullAdder0
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUM_COMP_U2|bit1_fullAdder:\fullAdderLoop:1:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUM_COMP_U2|bit1_fullAdder:\fullAdderLoop:2:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUM_COMP_U2|bit1_fullAdder:\fullAdderLoop:3:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUM_COMP_U2|bit1_fullAdder:\fullAdderLoop:4:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUM_COMP_U2|bit1_fullAdder:\fullAdderLoop:5:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUM_COMP_U2|bit1_fullAdder:\fullAdderLoop:6:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUM_COMP_U2|bit1_fullAdder:\fullAdderLoop:7:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_dec:Conv|bitn_fullAdder:SUM_COMP_U2|bit1_fullAdder:\fullAdderLoop:8:fullAdder_i
+A => S.IN0
+A => Cout.IN0
+B => S.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_sseg:Disp_Res_D
+A[0] => Mux0.IN36
+A[0] => Mux1.IN36
+A[0] => Mux2.IN36
+A[0] => Mux3.IN36
+A[0] => Mux4.IN36
+A[0] => Mux5.IN36
+A[0] => Mux6.IN36
+A[1] => Mux0.IN35
+A[1] => Mux1.IN35
+A[1] => Mux2.IN35
+A[1] => Mux3.IN35
+A[1] => Mux4.IN35
+A[1] => Mux5.IN35
+A[1] => Mux6.IN35
+A[2] => Mux0.IN34
+A[2] => Mux1.IN34
+A[2] => Mux2.IN34
+A[2] => Mux3.IN34
+A[2] => Mux4.IN34
+A[2] => Mux5.IN34
+A[2] => Mux6.IN34
+A[3] => Mux0.IN33
+A[3] => Mux1.IN33
+A[3] => Mux2.IN33
+A[3] => Mux3.IN33
+A[3] => Mux4.IN33
+A[3] => Mux5.IN33
+A[3] => Mux6.IN33
+A[4] => Mux0.IN32
+A[4] => Mux1.IN32
+A[4] => Mux2.IN32
+A[4] => Mux3.IN32
+A[4] => Mux4.IN32
+A[4] => Mux5.IN32
+A[4] => Mux6.IN32
+SSEG[0] <= Mux6.DB_MAX_OUTPUT_PORT_TYPE
+SSEG[1] <= Mux5.DB_MAX_OUTPUT_PORT_TYPE
+SSEG[2] <= Mux4.DB_MAX_OUTPUT_PORT_TYPE
+SSEG[3] <= Mux3.DB_MAX_OUTPUT_PORT_TYPE
+SSEG[4] <= Mux2.DB_MAX_OUTPUT_PORT_TYPE
+SSEG[5] <= Mux1.DB_MAX_OUTPUT_PORT_TYPE
+SSEG[6] <= Mux0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora_Top|bin_to_sseg:Disp_Res_U
+A[0] => Mux0.IN36
+A[0] => Mux1.IN36
+A[0] => Mux2.IN36
+A[0] => Mux3.IN36
+A[0] => Mux4.IN36
+A[0] => Mux5.IN36
+A[0] => Mux6.IN36
+A[1] => Mux0.IN35
+A[1] => Mux1.IN35
+A[1] => Mux2.IN35
+A[1] => Mux3.IN35
+A[1] => Mux4.IN35
+A[1] => Mux5.IN35
+A[1] => Mux6.IN35
+A[2] => Mux0.IN34
+A[2] => Mux1.IN34
+A[2] => Mux2.IN34
+A[2] => Mux3.IN34
+A[2] => Mux4.IN34
+A[2] => Mux5.IN34
+A[2] => Mux6.IN34
+A[3] => Mux0.IN33
+A[3] => Mux1.IN33
+A[3] => Mux2.IN33
+A[3] => Mux3.IN33
+A[3] => Mux4.IN33
+A[3] => Mux5.IN33
+A[3] => Mux6.IN33
+A[4] => Mux0.IN32
+A[4] => Mux1.IN32
+A[4] => Mux2.IN32
+A[4] => Mux3.IN32
+A[4] => Mux4.IN32
+A[4] => Mux5.IN32
+A[4] => Mux6.IN32
+SSEG[0] <= Mux6.DB_MAX_OUTPUT_PORT_TYPE
+SSEG[1] <= Mux5.DB_MAX_OUTPUT_PORT_TYPE
+SSEG[2] <= Mux4.DB_MAX_OUTPUT_PORT_TYPE
+SSEG[3] <= Mux3.DB_MAX_OUTPUT_PORT_TYPE
+SSEG[4] <= Mux2.DB_MAX_OUTPUT_PORT_TYPE
+SSEG[5] <= Mux1.DB_MAX_OUTPUT_PORT_TYPE
+SSEG[6] <= Mux0.DB_MAX_OUTPUT_PORT_TYPE
+
+
